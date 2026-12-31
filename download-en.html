@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Mailmate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="en.html">Home</a></li>
+<li><a href="download-en.html" aria-current="page">Download</a></li>
+<li><a href="manual-en.html">Manual</a></li>
+<li><a href="privacy.html#en">Privacy</a></li>
+<li><a href="download.html" lang="nl" hreflang="nl">Nederlands</a></li>
+</ul>
+</nav>
+<main>
+<h1>Download Mailmate</h1>
+<p>Version 1.70.11, 30 December 2026. You can choose between the installer and the portable version. The program itself is the same in both cases.</p>
+
+<h2>Installer</h2>
+<p>The best choice for most people.</p>
+<p><a href="https://github.com/martenpu/mailmate-site/releases/latest/download/mailmatesetup.exe">Download the installer (mailmatesetup.exe, 37 MB)</a></p>
+<ol>
+<li>Close Mailmate if it is still open and start mailmatesetup.exe.</li>
+<li>Choose a folder and what you want to set up: Mailmate as an e-mail program in Windows, a shortcut on the desktop, and Mailmate in the Send to menu.</li>
+<li>Administrator rights are normally not needed.</li>
+</ol>
+
+<h2>Portable version</h2>
+<p>This version does not need to be installed.</p>
+<p><a href="https://github.com/martenpu/mailmate-site/releases/latest/download/mailmate-portable.zip">Download the portable version (mailmate-portable.zip, 46 MB)</a></p>
+<ol>
+<li>Extract the zip file to a folder of your choice. Do not start Mailmate from inside the zip file.</li>
+<li>Start Mailmate.exe in that folder.</li>
+</ol>
+<p>With the portable version, too, your messages and settings are stored in your Windows profile by default, in the folder %APPDATA%\Mailmate, not next to the program. If you want them somewhere else, for example on a USB stick, start Mailmate with a folder of your own: <code>Mailmate.exe /profile:"e:\mailmate data"</code>. On another computer you have to enter your passwords again.</p>
+
+<h2>Switching to English</h2>
+<p>The first time, Mailmate starts in Dutch. Press <kbd>Alt+L</kbd> for the menu Beeld (View), choose Taal (Language) and then English. Mailmate restarts in English.</p>
+
+<h2>If Windows shows a warning</h2>
+<p>Mailmate has no digital signature. Your browser or Windows may therefore say that the file is unknown. In the message from Windows, choose <strong>More info</strong> and then <strong>Run anyway</strong>. Only do this if you got Mailmate from this site. If Smart App Control is on in Windows 11, Windows may block Mailmate completely.</p>
+
+<h2>What do you need?</h2>
+<ul>
+<li>Windows 10 or 11, 64-bit.</li>
+<li>Microsoft Edge WebView2 Runtime to show HTML messages. It is almost always on your computer already. If it is missing, Mailmate tells you and gives you a link.</li>
+<li>A mail account with IMAP or POP3. For Gmail, see the <a href="manual-en.html#account">manual</a>. An account at Outlook.com or Microsoft 365 currently only works if you have your own app registration at Microsoft.</li>
+</ul>
+
+<h2>Updating</h2>
+<p>At startup Mailmate checks for a new version by itself and asks whether you want to install it. This also applies to the portable version. You can also check yourself with Help, Check for updates.</p>
+
+<h2>Removing Mailmate</h2>
+<p>You remove the installed program in the Windows settings, under Apps. You remove the portable version by deleting the folder with Mailmate.exe. In both cases your messages, accounts and settings stay in %APPDATA%\Mailmate. If you want to remove those as well, delete that folder yourself.</p>
+
+<h2>Checksums</h2>
+<p>With these you can check whether a file was downloaded correctly (SHA-256).</p>
+<ul>
+<li>mailmatesetup.exe: <code>c2b6e1fd9243b923631c1680fecec5a1fda93f586db556a6718bf98681c1aa7c</code></li>
+<li>mailmate-portable.zip: <code>d5379e3633998f1105e9fe68a504f86c68ddba1a205e7071ce33eba7f5565dfb</code></li>
+</ul>
+</main>
+</body>
+</html>

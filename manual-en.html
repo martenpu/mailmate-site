@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mailmate manual</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="en.html">Home</a></li>
+<li><a href="download-en.html">Download</a></li>
+<li><a href="manual-en.html" aria-current="page">Manual</a></li>
+<li><a href="privacy.html#en">Privacy</a></li>
+<li><a href="manual-nl.html" lang="nl" hreflang="nl">Nederlands</a></li>
+</ul>
+</nav>
+<main>
+<h1>Mailmate manual</h1>
+
+<p>Mailmate is an e-mail program that you operate entirely with the keyboard. It is made to work well with the screen readers JAWS and NVDA. This manual also assumes that you do everything with the keyboard.</p>
+
+<p class="tip">Read this page with the heading keys of your screen reader: <kbd>H</kbd> jumps to the next heading, <kbd>2</kbd> to the next chapter. <kbd>T</kbd> jumps to a table of shortcut keys.</p>
+
+<p class="tip">The buttons Yes, No and OK in message boxes come from Windows itself, so they follow the language of Windows.</p>
+
+<h2 id="contents">Contents</h2>
+<ol>
+  <li><a href="#window">The main window</a></li>
+  <li><a href="#account">First add an account</a></li>
+  <li><a href="#fetch">Sending and receiving mail</a></li>
+  <li><a href="#list">The message list</a></li>
+  <li><a href="#contextmenu">The context menu: replying and more</a></li>
+  <li><a href="#properties">Message properties: Alt+Enter</a></li>
+  <li><a href="#reading">Reading a message</a></li>
+  <li><a href="#writing">Writing a message</a></li>
+  <li><a href="#folders">Folders</a></li>
+  <li><a href="#columns">Columns and sorting</a></li>
+  <li><a href="#rules">Rules</a></li>
+  <li><a href="#options">Options</a></li>
+  <li><a href="#shortcuts">Overview of shortcut keys</a></li>
+</ol>
+
+<h2 id="window">1. The main window</h2>
+
+<p>When Mailmate starts, the focus is in the <strong>message list</strong>. The main window has these parts:</p>
+
+<ul>
+  <li><strong>The menu bar</strong> at the top. You open it with <kbd>Alt</kbd> or <kbd>F10</kbd>. Use the left and right arrows to move between the menus: File, Edit, View, Message, Tools and Help. Down arrow opens a menu. Each menu also has its own shortcut key, for example <kbd>Alt+T</kbd> for Tools.</li>
+  <li><strong>The folder list</strong>. It contains the standard folders Inbox, Outbox, Sent items, Deleted items, Drafts and Blocked, and the folders you create yourself. After a folder, the number of unread messages is shown in brackets.</li>
+  <li><strong>The message list</strong> with the messages of the chosen folder.</li>
+  <li><strong>The preview pane</strong> below the list, with the message details, the attachments and the message text. You can turn it off in Tools, Options.</li>
+  <li><strong>The status bar</strong> at the bottom, showing for example the number of messages in the folder. JAWS reads it with <kbd>Insert+Page Down</kbd>, NVDA with <kbd>Insert+End</kbd>.</li>
+</ul>
+
+<p>In the <strong>Help</strong> menu (<kbd>Alt+H</kbd>) you find this manual (also with <kbd>F1</kbd>), <strong>Report a problem or suggestion</strong>, <strong>Check for updates</strong> and <strong>About Mailmate</strong>, with the version number. If you choose Report a problem or suggestion, a new message to mailmate@kpnmail.nl opens. The focus is in the subject; you fill in the subject and the text yourself.</p>
+
+<p>At startup Mailmate checks by itself whether there is a new version and downloads it in the background. With <strong>Check for updates</strong> you check right away. If there is a new version, you hear that it is being downloaded; then you choose <strong>Update now</strong> (Mailmate closes and starts again with the new version) or <strong>At next start</strong>. If there is no new version, Mailmate says: No update found.</p>
+<p>If Mailmate is in a protected folder, such as C:\Program Files, updating needs permission from Windows. Mailmate explains this first. Choose <strong>Continue</strong> and then answer Yes to the question from Windows. If you choose <strong>Do not update</strong>, you use the current version and Mailmate asks again at the next start.</p>
+<p>After updating, Mailmate tells you which version it was updated to. If that version comes with a readme explaining what is new, you see that text in a window. The focus is in the text; read it with the arrow keys. <strong>Close</strong> or <kbd>Esc</kbd> closes the window.</p>
+
+<p><kbd>F6</kbd> moves to the next part of the window: folder list, message list, message details and message text. <kbd>Shift+F6</kbd> moves back. You can also move between the parts with <kbd>Tab</kbd> and <kbd>Shift+Tab</kbd>.</p>
+
+<h2 id="account">2. First add an account</h2>
+
+<p>Before you can fetch mail, you have to add an account. Mailmate works with <strong>IMAP</strong> and with <strong>POP3</strong>.</p>
+
+<ul>
+  <li><strong>IMAP</strong>: your mail stays on the server. What you have read or deleted, you also see on your phone or in webmail. This is usually the best choice.</li>
+  <li><strong>POP3</strong>: the mail is fetched to your computer. You can choose whether it is then removed from the server.</li>
+</ul>
+
+<h3>How to add an account</h3>
+<ol>
+  <li>Press <kbd>Alt+T</kbd> to open the <strong>Tools</strong> menu.</li>
+  <li>Move down to <strong>Accounts</strong> and press <kbd>Enter</kbd>. The Accounts window opens.</li>
+  <li>Press <kbd>Tab</kbd> to go to the <strong>Add</strong> button and press <kbd>Enter</kbd>, or press <kbd>Alt+A</kbd> right away.</li>
+  <li>The Account window opens on the <strong>General</strong> tab, with the focus in the Account name field. Move through the fields with <kbd>Tab</kbd> and fill them in:
+    <ul>
+      <li><strong>Account name</strong>: the name you see in lists, for example "Home" or "Work". If you leave it empty, you see the e-mail address.</li>
+      <li><strong>Where mail goes</strong>: by default this list is set to All mail goes to Inbox. Choose Own folders for this account if the mail of this account should not go to the shared Inbox. The folder list then gets a folder with the name of the account, with its own Inbox, Sent items and Spam below it, and with IMAP the folders of the server. If you change the account name later, the folder gets that name too, unless you renamed the folder yourself. The messages of this account move along. If you choose All mail goes to Inbox again, they move back. Deleted items, Drafts, Outbox and Blocked are always shared.</li>
+      <li><strong>Sign-in method</strong>: usually "Password or app password". Choose with the arrow keys.</li>
+      <li><strong>Your name</strong>: the name the recipient sees as the sender.</li>
+      <li><strong>E-mail address</strong>.</li>
+      <li><strong>Password</strong>.</li>
+      <li><strong>User name</strong>: leave it empty if it is the same as your e-mail address.</li>
+      <li><strong>Account type</strong>: IMAP or POP3. Choose with the arrow keys.</li>
+      <li><strong>Incoming server</strong>, port and security, and the <strong>SMTP server</strong> for sending. You get these details from your provider, if Mailmate has not filled them in by itself.</li>
+      <li>Then come the settings for IMAP or POP3, for example how many months of mail Mailmate fetches the first time.</li>
+    </ul>
+  </li>
+  <li>Press <kbd>Tab</kbd> to go to the <strong>Test account</strong> button and press <kbd>Enter</kbd>, or press <kbd>Alt+T</kbd>. Mailmate then tries to connect and sign in to the incoming and the outgoing server. Afterwards you get an overview with "OK" or "Error" for each step and what went wrong. Read it with the arrow keys and close it with <kbd>Esc</kbd>.</li>
+  <li>For IMAP, press <kbd>Ctrl+Tab</kbd> to go to the <strong>Folders</strong> tab. There you choose which folders on the server Mailmate fetches. Each line says "on" or "off"; the <kbd>Space bar</kbd> turns a folder on or off. By default <strong>Inbox</strong> and <strong>Spam</strong> are on. The button <strong>Get folders from the server</strong> (<kbd>Alt+G</kbd>) adds all the other folders on the server, turned off at first. Mailmate keeps the Inbox and all folders that are on in step with the server: if you delete or read a message here, that also happens on the server, and the other way round. If you move a message on the server to another folder that is on, it moves along in Mailmate. The trash on the server is only fetched.</li>
+  <li>Press <kbd>Ctrl+Tab</kbd> to go to the <strong>Signature</strong> tab. There you type a signature that is placed below every new message.</li>
+  <li>Press <kbd>Tab</kbd> to go to <strong>OK</strong> and press <kbd>Enter</kbd>. The account is saved.</li>
+  <li>Press <kbd>Tab</kbd> to go to <strong>Close</strong> to close the Accounts window.</li>
+</ol>
+
+<h3>Gmail</h3>
+<p>For Gmail you need an <strong>app password</strong>. Turn on 2-Step Verification in your Google account and create an app password on the page myaccount.google.com/apppasswords. Enter the 16-letter code, without spaces, as the Password and choose "Password or app password" as the sign-in method.</p>
+<p>If you type a Gmail address, a link appears after the Password field: <strong>Create an app password at Google</strong>. Press <kbd>Tab</kbd> from the password field to reach it and press <kbd>Enter</kbd>. Google's page then opens in your browser. Create the app password there, go back to Mailmate with <kbd>Alt+Tab</kbd> and enter the code as the Password.</p>
+<p>If you choose <strong>Google</strong> or <strong>Microsoft</strong> as the sign-in method, you sign in with the <strong>Sign in in the browser</strong> button; no password is needed. Above it is the check box <strong>Use own client ID and client secret</strong> (for Microsoft: Use own client ID). Leave it off, unless you have your own project at Google Cloud or your own registration at Microsoft. Only when you switch it on do the fields OAuth client ID and (for Google) OAuth client secret appear. If Mailmate does not have its own client ID for Microsoft yet, the check box is switched on straight away for Microsoft.</p>
+
+<h3>Changing or deleting an account</h3>
+<p>In the Accounts window, use the arrow keys to go to the account. <kbd>Alt+I</kbd> (<strong>Properties</strong>) opens its settings, <kbd>Alt+D</kbd> (<strong>Delete</strong>) deletes the account. Your messages are kept.</p>
+<p>If you have more than one account, choose the default account with <kbd>Alt+S</kbd> (<strong>Set as default</strong>). The list then shows "(default)" after its name. Mailmate sends with the default account when it cannot tell from a message which account it belongs to. If you set nothing, the first account is the default.</p>
+
+<h2 id="fetch">3. Sending and receiving mail</h2>
+<p><kbd>F5</kbd> or <kbd>Ctrl+M</kbd> sends the messages in the Outbox and fetches new mail. Mailmate fetches mail right away when it starts, and after that automatically every so many minutes. You set this in Tools, Options.</p>
+<p><kbd>Shift+F5</kbd> (Tools, <strong>Send messages</strong>) only sends what is in the Outbox. <kbd>Ctrl+Shift+F5</kbd> (Tools, <strong>Stop sending and receiving</strong>) stops sending and fetching. Messages that have not been sent stay in the Outbox and are sent the next time.</p>
+<p>Attachments can be at most 150 MB together. Above 25 MB Mailmate asks whether you want to add the attachment anyway, because many mail servers refuse such large messages.</p>
+<p>When new mail arrives, you hear a sound. You can also have Mailmate say how many new messages there are. You can read this again in the status bar: with <kbd>Insert+Page Down</kbd> in JAWS or <kbd>Insert+End</kbd> in NVDA.</p>
+
+<h2 id="list">4. The message list</h2>
+
+<p>Use down arrow and up arrow to move through the messages. Your screen reader reads the columns of each message, for example the status, the sender, the subject and the date. The status tells you whether a message is unread, replied to or forwarded; if there is nothing to report, the status is empty. If you are already at the top or bottom, you hear a beep. Hold <kbd>Shift</kbd> to select several messages; you also hear a beep then if you cannot go further.</p>
+
+<h3>Column by column</h3>
+<p>With <kbd>Right arrow</kbd> and <kbd>Left arrow</kbd> you move from column to column within a message. You then hear only that column, for example "Subject: Meeting on Tuesday". If you then move to another message with up or down arrow, you stay in the same column.</p>
+<p>Press <kbd>Ctrl+C</kbd> to copy the text of that column, for example the subject or the sender. For the sender you copy the name and the e-mail address, for example "John Smith &lt;john@example.com&gt;". If you have not first chosen a column with left or right arrow, <kbd>Ctrl+C</kbd> copies the whole message. You can then paste it into another folder with <kbd>Ctrl+V</kbd>. If you paste it into a folder on your computer, for example in File Explorer, it becomes a so-called .eml file. Most e-mail programs can open such a file.</p>
+
+<h3>Useful keys in the list</h3>
+<ul>
+  <li><kbd>Enter</kbd>: open the message.</li>
+  <li><kbd>Space</kbd>: go to the next unread message. <kbd>Shift+Space</kbd>: go to the previous one. If there are no more in this folder, Mailmate asks whether you want to go to another folder with unread messages.</li>
+  <li><kbd>Ctrl+Q</kbd>: mark as read. <kbd>Ctrl+U</kbd>: mark as unread.</li>
+  <li><kbd>Delete</kbd>: delete. The message goes to Deleted items. There the most recently deleted message is at the top, so you find it again quickly. In the list you move to the next message, or to the previous one if there is no next message. This also applies when you delete many messages at once.</li>
+  <li><kbd>Shift+Delete</kbd> in the message list, or in a message you opened with Enter: delete permanently, in any folder. Mailmate first asks whether you want to delete the message permanently. If you choose Yes, the message is gone and does not go to Deleted items. This cannot be undone.</li>
+  <li><kbd>Ctrl+Shift+V</kbd>: move to another folder.</li>
+  <li><kbd>Ctrl+Shift+G</kbd>: turn a flag on or off.</li>
+  <li><kbd>Ctrl+A</kbd>: select all messages.</li>
+  <li><kbd>F3</kbd> or <kbd>Ctrl+Shift+F</kbd>: advanced search. Mailmate searches the folder you are in and its subfolders. If you are on <strong>Local folders</strong>, Mailmate searches all folders. In the <strong>Search in</strong> list you can choose something else, such as <strong>All folders</strong>. In <strong>Any words</strong> each word may be in a different place; if you put the words between quotation marks, they must follow each other exactly. <kbd>Esc</kbd> stops the search.</li>
+</ul>
+
+<h2 id="contextmenu">5. The context menu: replying and more</h2>
+
+<p>In the message list, press the <strong>Applications key</strong> or <kbd>Shift+F10</kbd>. A menu opens for the message you are on. Move through the choices with the arrow keys and press <kbd>Enter</kbd>, or press the underlined letter.</p>
+
+<table>
+  <caption>Choices in the context menu of the message list</caption>
+  <thead><tr><th scope="col">Choice</th><th scope="col">What it does</th><th scope="col">Shortcut key</th></tr></thead>
+  <tbody>
+    <tr><td>Open</td><td>Open the message to read it.</td><td><kbd>Enter</kbd></td></tr>
+    <tr><td>Reply</td><td>Write a reply to the sender.</td><td><kbd>Ctrl+R</kbd></td></tr>
+    <tr><td>Reply all</td><td>Write a reply to the sender and to everyone in To and CC.</td><td><kbd>Ctrl+Shift+R</kbd></td></tr>
+    <tr><td>Forward</td><td>Send the message to someone else, with the attachments.</td><td><kbd>Ctrl+F</kbd></td></tr>
+    <tr><td>Properties</td><td>View the main details of the message (see chapter 6).</td><td><kbd>Alt+Enter</kbd></td></tr>
+    <tr><td>Add sender to address book</td><td>Put the sender in your address book. You can change the name and address first.</td><td></td></tr>
+    <tr><td>Create rule from this message</td><td>Create a rule for messages like this one, for example to always move them to a folder (see chapter 11).</td><td></td></tr>
+    <tr><td>Block sender</td><td>From now on, send messages from this sender to the Blocked folder.</td><td></td></tr>
+  <tr><td>Not spam</td><td>In the Spam folder: moves the message to the Inbox and removes a mark such as [SPAM] from the start of the subject. With IMAP it is also moved back to the Inbox at your provider the next time mail is fetched, so that the spam filter there can learn from it. In other folders, Not spam is in the menu if the subject starts with such a mark, for example [SPAM], ***SPAM*** or [Junk]. Then only the mark is removed and the message stays where it is. Also in the Edit menu.</td><td></td></tr>
+    <tr><td>Copy, Cut, Paste</td><td>Copy or move messages to another folder: copy or cut here, go to the folder and paste.</td><td><kbd>Ctrl+X</kbd>, <kbd>Ctrl+V</kbd></td></tr>
+    <tr><td>Move to folder</td><td>Choose a folder to move the message to.</td><td><kbd>Ctrl+Shift+V</kbd></td></tr>
+    <tr><td>Delete</td><td>Move the message to Deleted items.</td><td><kbd>Delete</kbd></td></tr>
+  </tbody>
+</table>
+
+<p>The Applications key also works in the message text and in the list of attachments, with the choices that are useful there, such as copying, saving an attachment or opening an attachment.</p>
+
+<h2 id="properties">6. Message properties: Alt+Enter</h2>
+
+<p>In the message list, or in an open message, press <kbd>Alt+Enter</kbd>. A window opens with the details of the message, one detail per line. Read them with down arrow and up arrow. <kbd>Esc</kbd> closes the window again.</p>
+
+<p>You find there, among other things:</p>
+<ul>
+  <li><strong>From</strong>, <strong>To</strong> and <strong>CC</strong>: who sent the message and to whom, with the e-mail addresses.</li>
+  <li><strong>Reply to</strong>: the address a reply goes to. With mailing lists this is often the list, not the sender.</li>
+  <li><strong>Subject</strong> and <strong>Date</strong>, with the day of the week.</li>
+  <li><strong>Account</strong> and <strong>Folder</strong>: which account the message came in on and which folder it is in.</li>
+  <li><strong>Flag</strong>, <strong>Status</strong> (read or unread) and <strong>Size</strong>.</li>
+  <li><strong>Message format</strong> (HTML or plain text) and the number of <strong>attachments</strong>.</li>
+</ul>
+
+<p>To see all the technical header lines, such as Received and List-Id, press <kbd>Alt+Shift+Enter</kbd>.</p>
+
+<h2 id="reading">7. Reading a message</h2>
+<p>In the list, press <kbd>Enter</kbd> to open a message. It opens in its own tab, or in a new window if you chose that in Tools, Options. The focus is in the message text. Read it with the reading keys of your screen reader.</p>
+<ul>
+  <li><kbd>Esc</kbd>: close the message and go back to the list.</li>
+  <li><kbd>Ctrl+Tab</kbd> and <kbd>Ctrl+Shift+Tab</kbd>: switch between the message list and open messages. <kbd>Ctrl+Shift+F4</kbd> closes all open messages.</li>
+  <li><kbd>Alt+Right Arrow</kbd> and <kbd>Alt+Left Arrow</kbd>: close the message and immediately open the next or previous message from the list, read or unread.</li>
+  <li><kbd>Ctrl+Shift+A</kbd>: go to the list of attachments. There you open an attachment with <kbd>Enter</kbd> and save it with <kbd>Ctrl+S</kbd>. For programs, scripts and Office files with macros, Mailmate first asks whether you really want to open them. Word and Excel open an attachment in Protected View; to edit it, choose Enable Editing in Word or Excel.</li>
+  <li><strong>Misleading links</strong>: if the text of a link contains a web address but the link goes to a different website, Mailmate first asks whether you want to open it. You hear which address is in the text and where the link really goes. If you do not trust the message, choose No. This is fairly common in newsletters, even when nothing is wrong. A link with ordinary words, such as "click here", gives no warning. With Open in browser you click in the browser itself; Mailmate does not check the links there.</li>
+  <li><kbd>Shift+Tab</kbd> from the text: go to the attachments and then the <strong>BCC</strong>, <strong>CC</strong>, <strong>To</strong> and <strong>From</strong> fields. Press <kbd>Tab</kbd> to go back. CC and BCC are only there if they are filled in. You see BCC almost only in messages you sent yourself.</li>
+  <li><kbd>F6</kbd>: go to the <strong>Message details</strong> list, with one address per line, followed by the date, the subject and the attachments. <kbd>Shift+F6</kbd> takes you back to the text.</li>
+  <li><kbd>Enter</kbd> on an address, in that list or in one of the fields: a menu with <strong>Write message to this address</strong>, <strong>Copy address</strong> and <strong>Add to address book</strong>. If a field contains more than one address, the address at the cursor is used.</li>
+  <li><kbd>Space</kbd> (in text view): go to the next unread message.</li>
+</ul>
+<p>In the View menu you can turn on <strong>Text view</strong>. You then see every message as plain text. There you also choose whether images from the internet are loaded.</p>
+
+<h2 id="writing">8. Writing a message</h2>
+<p>Press <kbd>Ctrl+N</kbd> for a new message. The focus is in the <strong>To</strong> field. Press <kbd>Tab</kbd> to go to CC, BCC, Subject and the message text. <kbd>Shift+Tab</kbd> from To takes you to <strong>From</strong> (the account you send with), then the <strong>Send</strong> button and then the <strong>Attachments</strong> list.</p>
+<p>If you press <kbd>Shift+Tab</kbd> in the To field, you are in the <strong>From</strong> list. There you choose with up and down arrow which account you send with. Mailmate already chooses the right account by itself:</p>
+<ul>
+  <li>When replying and forwarding: the account the mail came in with.</li>
+  <li>For a new message: the default account (see Tools, Accounts).</li>
+  <li>For a draft: the account you started the draft with.</li>
+</ul>
+<p>If you type the first letters of a name or address in To, CC or BCC, Mailmate suggests addresses from your address book and from addresses you used before.</p>
+<ul>
+  <li><kbd>Alt+S</kbd> or <kbd>Ctrl+Enter</kbd>: send.</li>
+  <li><kbd>Ctrl+S</kbd>: save as a draft in the Drafts folder.</li>
+  <li><kbd>Ctrl+Shift+A</kbd>: add an attachment. <kbd>Delete</kbd> in the Attachments list removes one.</li>
+  <li>Mailing a file from File Explorer: on the file, press <kbd>Shift+F10</kbd>, choose Send to and then Mailmate. A new message opens with the file attached. You can also select several files. First add Mailmate to that menu with the button <strong>Mailmate in the Send to menu</strong>, in Tools, Options, General.</li>
+  <li><kbd>Ctrl+V</kbd> with files on the clipboard: for example, copy one or more files in File Explorer with <kbd>Ctrl+C</kbd> and paste them into the message text. They are added to the Attachments list and go with your mail.</li>
+  <li><kbd>Ctrl+V</kbd> with a picture on the clipboard, such as a screenshot made with <kbd>Print Screen</kbd>: the picture is attached as a PNG file with the date and time in its name.</li>
+  <li><kbd>Esc</kbd>: close the window. If you changed something, Mailmate asks whether you want to keep it as a draft.</li>
+</ul>
+<p>Mailmate also saves a message you are writing automatically, every two minutes by default, in the <strong>Drafts</strong> folder. If something goes wrong, open it there with <kbd>Enter</kbd> and continue writing.</p>
+<p>In the <strong>Options</strong> menu (<kbd>Alt+P</kbd>) of the message window you choose <strong>Send as HTML</strong> or <strong>Send as plain text</strong>. HTML is the default; your choice applies only to the message you are writing at that moment. With HTML your message is sent with a font and with your formatted signature. You always type plain text yourself.</p>
+<p><strong>Search and replace.</strong> The <strong>Edit</strong> menu (<kbd>Alt+I</kbd>) of a new message contains:</p>
+<ul>
+  <li><kbd>Ctrl+F</kbd>: search. Type the word and press <kbd>Enter</kbd>. You are then in the text, on the word that was found. Mailmate searches from the cursor, and then from the beginning.</li>
+  <li><kbd>F3</kbd>: find the next one. <kbd>Shift+F3</kbd>: the previous one. You hear the line that contains the word.</li>
+  <li><kbd>Ctrl+H</kbd>: replace, from the beginning of your message. Enter what to find and what to replace it with. <kbd>Enter</kbd> goes to the next place and you hear the line. <kbd>Alt+R</kbd> replaces it and moves on to the next one; <kbd>Enter</kbd> skips it. <kbd>Alt+A</kbd> replaces everything at once. Mailmate does not replace anything in the quoted message or the signature.</li>
+</ul>
+<p><strong>Spell checking.</strong> Mailmate uses the Windows dictionary. Turn it on or off in Tools, Options, on the <strong>Spelling</strong> tab; there you also choose the language.</p>
+<ul>
+  <li><kbd>F7</kbd> (or Options, Check spelling): a window goes through the errors one by one. The focus is on the list of suggestions; the screen reader says the misspelled word and the first suggestion. <kbd>Enter</kbd> replaces. Also: Replace all, Ignore, Ignore all and Add to dictionary. In <strong>Replace with</strong> you type your own correction. The quoted original message and the signature are not checked.</li>
+  <li>While you type, the screen reader says "misspelled" after a space, Enter or punctuation mark following a misspelled word (can be turned off).</li>
+  <li>Applications key or <kbd>Shift+F10</kbd> in the message text: if the cursor is on a misspelled word, the suggestions are at the top of the context menu, with Ignore all and Add to dictionary. Also Check spelling, Undo, Cut, Copy, Paste, Delete and Select all.</li>
+  <li>With "Check spelling before sending" (off by default) the check runs first when you send, if there are errors.</li>
+</ul>
+
+<h3 id="addressbook">The address book</h3>
+<p>Open the address book with <kbd>Ctrl+Shift+B</kbd> (or Tools, Address book). Each address is a separate line in the list. <kbd>Alt</kbd> opens the <strong>Address book</strong> menu; it also shows the shortcut keys.</p>
+<ul>
+  <li><kbd>Enter</kbd>: write a message to the chosen addresses.</li>
+  <li><kbd>Ctrl+N</kbd>: a new contact. <kbd>Ctrl+Shift+N</kbd>: another e-mail address for the chosen contact (also in the Edit window).</li>
+  <li><kbd>F2</kbd>: change. <kbd>Delete</kbd>: delete.</li>
+  <li><kbd>F3</kbd>: search, as with messages. Enter words, a name or an e-mail address. The list then shows only what was found; <kbd>Esc</kbd> stops the search, a second <kbd>Esc</kbd> closes the address book.</li>
+  <li><strong>Sort</strong> (<kbd>Alt+O</kbd>, or in the menu): alphabetically, most recently added at the top, or groups at the top. <strong>Groups at the top</strong> is only there if you have a group; you are then taken to the first group. Choose in the combo box with the arrow keys and press <kbd>Enter</kbd>: the list is sorted and you are taken there. <kbd>Tab</kbd> also sorts the list and takes you to the next button.</li>
+</ul>
+<h4>More address books</h4>
+<p>You can make more address books, for example for family, friends or work. The address book opens in the contact list of the address book you chose last; the first time that is the <strong>Default address book</strong>.</p>
+<ul>
+  <li><kbd>Shift+Tab</kbd> from the contacts takes you to the <strong>Address book</strong> combo box (<kbd>Alt+K</kbd>). Each name shows how many contacts it holds. Choose an address book with the arrow keys, then press <kbd>Enter</kbd>: the contacts of that address book appear in the list and you are taken there. <kbd>Tab</kbd> does the same. While you choose with the arrow keys, the contact list does not change yet.</li>
+  <li>In that combo box: the Applications key (or <kbd>Shift+F10</kbd>), <strong>New address book</strong> makes a new address book. <kbd>F2</kbd> renames it. <kbd>Delete</kbd> deletes it, together with the contacts in it; Mailmate asks first. The Default address book cannot be deleted or renamed.</li>
+  <li>The same commands are in the <strong>Address book</strong> menu: New address book, Rename address book and Delete address book.</li>
+  <li>Someone is in the address book twice: press the Applications key on the duplicate and choose <strong>Add to existing contact</strong>. It is also in the Address book menu. You are then in a list, on the name that is most alike; choose another one if needed and press <kbd>Enter</kbd>. All addresses of the duplicate are added and the duplicate disappears. The name of the chosen contact stays. In the label field you can enter what the address is for, such as Work. Groups stay correct.</li>
+  <li>To move a contact to another address book: choose it in the list, press the Applications key (or right-click) and choose <strong>Move to address book</strong>. It is also in the Address book menu. Choose the address book with the arrow keys and press <kbd>Enter</kbd>. You can also choose several contacts at once (with <kbd>Shift</kbd> or <kbd>Ctrl</kbd>). The shortcut menu of the list also has Write message, Edit, Add e-mail address, Delete and New contact.</li>
+  <li>A new contact (<kbd>Ctrl+N</kbd>) goes into the chosen address book. With <strong>Add sender to address book</strong> Mailmate then asks which address book the contact goes into: choose with the arrow keys and press <kbd>Enter</kbd>. If you only have the Default address book, you are not asked. Addresses Mailmate adds automatically when replying go into the active address book: the one you chose last in the address book.</li>
+  <li>When you type in To, CC and BCC, Mailmate suggests addresses from all address books.</li>
+</ul>
+<h4>Groups</h4>
+<p>With a group you send a message to several people at once, for example a club. A group is an ordinary line in the contact list: &quot;Walking club, group, 8 people&quot;.</p>
+<ul>
+  <li><kbd>Ctrl+G</kbd>: a new group. Enter a name and choose <strong>Add members</strong>. Press <kbd>Space</kbd> to check who should be in it. The <strong>Search</strong> box makes the list shorter; <kbd>Enter</kbd> takes you to what was found.</li>
+  <li>Quicker: choose contacts in the address book with <kbd>Shift</kbd> or <kbd>Ctrl</kbd>, press the Applications key and choose <strong>Add to group</strong>.</li>
+  <li><kbd>F2</kbd> changes the group, <kbd>Delete</kbd> deletes it. The contacts stay. In the group window <kbd>Delete</kbd> takes someone out of the group. If you change a contact's address, the group follows.</li>
+  <li><kbd>Enter</kbd> on the group: a message to all members. You can also type the first letters of the group in To, CC or BCC and press <kbd>Enter</kbd>. The field then shows only the name of the group; when sending, Mailmate uses the addresses of the members.</li>
+  <li>Applications key (or <kbd>Shift+F10</kbd>) in that field: <strong>View group members</strong> shows who is in it. <strong>Expand group into separate addresses</strong> puts the addresses themselves in the field, so you can take someone out for this message.</li>
+  <li><strong>Hide addresses from each other (in BCC)</strong> is on by default: the members then go into BCC and do not see each other's address. If you choose the group in To or CC yourself, Mailmate asks whether to move them to BCC.</li>
+  <li>With 50 members or more Mailmate warns you: many providers limit the number of recipients per message.</li>
+</ul>
+<h4>Importing contacts</h4>
+<p>First choose the address book the contacts should go into. Then choose <strong>Address book, Import</strong> in the menu: <strong>vCard files (.vcf)</strong>, <strong>Folder with vCards</strong> (all .vcf files in a folder, including subfolders) or <strong>Address book (.csv)</strong> (an export from Outlook or Thunderbird). Contacts already in that address book are skipped; a new address for someone who is already in it is added to that contact.</p>
+<p>In Tools, Options you can turn on <strong>Add to address book automatically when replying</strong>. With Reply the sender is added to the address book, with Reply all the other addresses too, if they are not in it yet. If you reply to your own mail, you are added yourself too. With Sort, Most recently added you see them at the top.</p>
+<p>When you type in To, CC or BCC, Mailmate also suggests addresses you have written to before, even if they are not in the address book. The button <strong>Clear recent addresses</strong> in <strong>Tools, Options</strong> empties that list. Mailmate first asks whether you really want that. The address book stays as it is.</p>
+
+<h2 id="folders">9. Folders</h2>
+<p>Press <kbd>Shift+Tab</kbd> or <kbd>F6</kbd> to go to the folder list. Choose a folder with the arrow keys and press <kbd>Enter</kbd>: the focus then goes to the messages in that folder.</p>
+<ul>
+  <li><kbd>Ctrl+I</kbd> or <kbd>Ctrl+Shift+I</kbd>: back to the Inbox, wherever you are. The focus is on the message where you last were in that folder. <kbd>Ctrl+Y</kbd>: a list of the folders, without the subfolders of a collapsed folder; choose a folder with the arrow keys and press <kbd>Enter</kbd> to go there.</li>
+  <li><kbd>Space</kbd> in the folder list: go to the first folder with unread mail, starting at the folder you are on and then further down (at the bottom it continues at the top). Deleted items, Spam and Blocked are skipped. The focus goes to the first unread message in the message list.</li>
+  <li><kbd>Ctrl+Shift+E</kbd>: create a new folder. In the folder list you can also do this with the Applications key; the new folder is then placed in the chosen folder.</li>
+  <li><kbd>Left arrow</kbd> on a folder with subfolders collapses it, <kbd>Right arrow</kbd> expands it. You can also use the Applications key and choose <strong>Collapse</strong> or <strong>Expand</strong>. Mailmate remembers this, also after a restart.</li>
+  <li><kbd>F2</kbd> in the folder list: rename a folder. <kbd>Delete</kbd>: delete a folder. Its messages then go to Deleted items. If the folder is kept in step with an IMAP server, Mailmate asks whether to delete it on the server too. If you choose Yes, the messages there go to the trash first.</li>
+  <li>Moving over a whole folder of .eml or .msg files, even hundreds of thousands: choose File, Import, <b>Whole folder of messages</b> and choose the folder. Mailmate first counts the messages. Then choose where they go and how they are divided. By default subfolders become folders in Mailmate, and Mailmate splits a folder with more than 10,000 messages by year and one with more than 100,000 by month. You hear the progress. Stop or <kbd>Escape</kbd> interrupts it; if you import the same folder again later, Mailmate continues where it left off. The files themselves stay where they are. Tip: put a very large archive in its own profile, with Tools, Options, Advanced, Data location. Your regular mail then stays fast.</li>
+<li>Moving mail over from Outlook classic: in Outlook, export to a .pst file (File, Open &amp; Export, Import/Export, Export to a file, Outlook Data File). Then in Mailmate choose File, Import, <b>Outlook data file (.pst)</b> and choose the file. Choose where the messages go: into Mailmate's folders (Inbox to Inbox, Sent Items to Sent items, and so on; Junk E-mail goes to Spam and the Outbox to Drafts), or together under a new folder. Other Outlook folders become folders of their own with the same name. Choose Import. You hear the progress in the Status box; Stop cancels. Read, unread and flags stay as they were in Outlook. Calendar, contacts, tasks and notes are not imported. Messages that are already there are skipped, so you can safely import the same file again. If Outlook is still open with this file, close Outlook first.</li>
+</ul>
+
+<h2 id="columns">10. Columns and sorting</h2>
+<p>In <strong>View, Columns</strong> you choose which columns you see and in which order. Each line says "on" or "off". The <kbd>Space bar</kbd> turns a column on or off. <kbd>Ctrl+Up arrow</kbd> and <kbd>Ctrl+Down arrow</kbd> move a column.</p>
+<p>The columns apply to the folder you are in. If you turn on the check box <strong>Apply this column order to all folders</strong>, all folders get the same order. In Sent items and Drafts, <strong>To</strong> replaces From, because there you are the sender yourself. The <strong>Reset to default</strong> button puts the columns back.</p>
+<p>In <strong>View, Sort</strong> you sort by date, sender or subject, from A to Z or from Z to A (by date: oldest first or newest first). Like the columns, this applies only to the folder you are in; the other folders keep their own sort order. If you want the same sort order in all folders, choose <strong>View, Sort, Apply this sort order to all folders</strong>. In <strong>View, Group</strong> you can group messages as conversations. Right arrow then expands a conversation, left arrow collapses it.</p>
+<p>If you sort by date (without conversations) and several messages with the same subject are directly below each other, <kbd>Ctrl+Left arrow</kbd> collapses them. You then see only the newest message, with for example &quot;10 messages, collapsed&quot; before it. <kbd>Ctrl+Right arrow</kbd> expands them again. A collapsed series stays collapsed, also when new mail arrives. If you press <kbd>Del</kbd> or <kbd>Shift+Del</kbd> on a collapsed series, you delete the whole series.</p>
+<p>To see all messages about a subject together, press <kbd>Ctrl+W</kbd>, or choose <strong>Show all messages with this subject</strong> in the <strong>Message</strong> menu or after pressing the Applications key on a message. Mailmate searches the current folder right away. You get a list of all messages with the same subject, newest at the top. &quot;Re:&quot;, &quot;Fwd:&quot; and a list name such as &quot;[Jaws]&quot; are ignored. <kbd>Esc</kbd> takes you back to the folder; the focus is then on the first message after the one you started from that still exists.</p>
+
+<h2 id="rules">11. Rules</h2>
+<p>With a rule Mailmate does something automatically with incoming mail, for example moving messages from a mailing list to a folder of their own.</p>
+<ol>
+  <li>Go to a message in the list, press the Applications key and choose <strong>Create rule from this message</strong>. You can also press <kbd>Alt+T</kbd>, choose <strong>Rules</strong> and then <strong>New</strong>.</li>
+  <li>Give the rule a name. Move through the conditions with <kbd>Tab</kbd>. Turn on a check box with the <kbd>Space bar</kbd>, for example "Sender contains". <kbd>Tab</kbd> then takes you to the text field below it.</li>
+  <li>Choose what should happen, for example "Move to folder". With the Choose folder button you choose the folder, or create a new one.</li>
+  <li>Under <strong>Advanced conditions and actions</strong> you find more, such as "Has attachments" or "Specific header line contains". With the latter you choose a field from the header lines, for example List-Id, and press <kbd>Tab</kbd> to change the value.</li>
+  <li>Press <kbd>Tab</kbd> to go to <strong>Save</strong>.</li>
+</ol>
+
+<h2 id="options">12. Options</h2>
+<p>In <strong>View, Language</strong> you choose Nederlands (Dutch) or English. Mailmate then asks whether it should restart; the new language applies after the restart.</p>
+<p>In <strong>Tools, Options</strong> you set, among other things:</p>
+<ul>
+  <li>whether the preview pane is shown below the list;</li>
+  <li>whether messages open in a new window or in a tab;</li>
+  <li>whether and how often Mailmate fetches mail automatically;</li>
+  <li><strong>Save drafts every so many minutes</strong>, 2 by default. 0 turns it off.</li>
+  <li>the button <strong>Clear recent addresses</strong>, which empties the list of suggested addresses;</li>
+  <li><strong>Check for updates at startup</strong>, on by default. If it is off, you check yourself with Help, Check for updates.</li>
+  <li><strong>Request read receipt</strong>, off by default. If it is on, Mailmate asks the recipient of every message you send for a confirmation that it has been read. The recipient can refuse, and not every mail program supports it.</li>
+  <li><strong>Respond to read receipt requests</strong>: what Mailmate does when you open a message whose sender asks for a read receipt. <strong>Always ask</strong> (default): Mailmate asks whether you want to send a read receipt. <strong>Always send</strong>: Mailmate sends it right away, without a message. <strong>Never send</strong>: Mailmate does nothing. Mailmate asks this once per message. A read receipt that was sent is then in Sent items.</li>
+  <li><strong>Colours</strong>: <strong>Same as Windows</strong> (default), <strong>Light</strong> or <strong>Dark</strong>. If Windows is set to dark mode, Mailmate is dark too with Same as Windows. Dark is easier on the eyes, also for whoever sits next to you. Light HTML messages are then shown dark as well. You will see the new colours after you restart Mailmate.</li>
+</ul>
+<p>Press <kbd>Ctrl+Tab</kbd> to go to another tab. The <strong>Accessibility</strong> tab has everything that can improve working with JAWS or NVDA:</p>
+<ul>
+  <li><strong>HTML view</strong>: how HTML messages are shown, with WebView2 (the default) or with the Windows view (Internet Explorer technology). The latter is older and less secure.</li>
+  <li><strong>WebView focus delay in seconds</strong>, 0.6 by default. If the screen reader reads a message twice, make this time longer.</li>
+  <li><strong>WebView2 accessibility always on</strong>, on by default. A change takes effect after you restart Mailmate.</li>
+  <li><strong>Have JAWS read HTML messages</strong>, on by default, and the <strong>waiting time before reading</strong>, 1 second by default. If reading starts too early or not at the top, make the waiting time longer.</li>
+  <li><strong>Windows text box when writing</strong>, on by default. The message text is then the standard Windows text box, as in the old Notepad. The screen reader then does not repeat the previous line on an empty line in a new message. If you still hear lines twice, turn the check box off and try it in a new message window.</li>
+  <li><strong>Status wording in the message list</strong>: <strong>Full words</strong> (default) or <strong>Short words</strong>. With short words you get unr for unread, rep for replied and fwd for forwarded. That is handy on a braille display.</li>
+  <li><strong>Extra announcement when selecting with Shift+arrow</strong>: off by default. Only turn this on if you hear nothing when selecting messages with <kbd>Shift</kbd> and an arrow key. If you hear the messages twice, turn it off again.</li>
+  <li><strong>Sound on?</strong> and <strong>Spoken notification for new mail</strong>, both on by default.</li>
+</ul>
+<p>On the <strong>Advanced</strong> tab you turn the log on or off. You only need it to track down a problem.</p>
+<p>There you also find the <strong>Data location</strong> button. It opens a window with the folder with your messages, accounts and settings. With <strong>Change</strong> you choose another folder, for example to switch profiles. If that folder already contains Mailmate data, Mailmate uses it. Otherwise Mailmate asks whether to take everything along or to start with an empty profile. If you then choose <strong>OK</strong>, in Options as well, Mailmate restarts. The data in the old place is kept. <strong>Default location</strong> takes you back to the usual folder; newer mail from the other folder does not come along.</p>
+<p>You can also start Mailmate directly with a certain profile, for example with its own shortcut: <code>Mailmate.exe /profile:"d:\mailmate profile"</code>. This applies to that time only; if you start Mailmate normally, your usual profile opens. If that folder does not contain any data yet, Mailmate asks whether to create a new, empty profile there. Only one Mailmate can be open at a time: close the other profile first.</p>
+<p>On the <strong>General</strong> tab, <strong>Write messages in</strong> lets you choose between <strong>HTML (with formatting)</strong> (the default) and <strong>Plain text</strong>. With HTML the message text is an HTML window, like the signature. You are in forms mode straight away and can type at once. Text you paste from OpenOffice or Word keeps headings, bold and lists. <kbd>Ctrl+1</kbd>, <kbd>Ctrl+2</kbd> and <kbd>Ctrl+3</kbd> turn a line into a heading, <kbd>Ctrl+0</kbd> makes it normal text again. Misspelled words are marked, so JAWS and NVDA report them themselves, also when you move over them with the arrow keys. <kbd>F7</kbd> works here too.</p>
+<p>The third choice is <strong>Windows text box with formatting</strong>. You also write with formatting, but in an ordinary text box, so the screen reader does not switch to forms mode. Mailmate itself says <q>heading 1</q>, <q>bulleted list</q> or <q>misspelled</q> when you move through the text with the arrow keys. The message window then has a <strong>Format</strong> menu (<kbd>Alt+O</kbd>):</p>
+<ul>
+  <li><kbd>Ctrl+B</kbd>, <kbd>Ctrl+I</kbd> and <kbd>Ctrl+U</kbd>: bold, italic and underline.</li>
+  <li><kbd>Ctrl+D</kbd>: font, size and color.</li>
+  <li><kbd>Ctrl+1</kbd>, <kbd>Ctrl+2</kbd> and <kbd>Ctrl+3</kbd>: heading; <kbd>Ctrl+0</kbd>: normal text.</li>
+  <li><kbd>Ctrl+Shift+L</kbd>: bullets. Choose a numbered list in the menu. <kbd>Enter</kbd> on an empty line ends the list.</li>
+  <li><kbd>Ctrl+L</kbd>, <kbd>Ctrl+E</kbd> and <kbd>Ctrl+R</kbd>: align left, center and align right.</li>
+  <li><kbd>Ctrl+K</kbd>: make a link.</li>
+</ul>
+<p>When you paste text from Word, OpenOffice or a web page, headings, lists, bold, italic and links are kept. Font, color, tables and images are not. A draft with a table or image therefore opens in the HTML window.</p>
+
+<h2 id="shortcuts">13. Overview of shortcut keys</h2>
+
+<table>
+  <caption>Shortcut keys in the main window</caption>
+  <thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead>
+  <tbody>
+    <tr><td><kbd>F5</kbd> or <kbd>Ctrl+M</kbd></td><td>Send and receive</td></tr>
+  <tr><td><kbd>Shift+F5</kbd></td><td>Send messages</td></tr>
+  <tr><td><kbd>Ctrl+Shift+F5</kbd></td><td>Stop sending and receiving</td></tr>
+    <tr><td><kbd>Ctrl+N</kbd></td><td>New message</td></tr>
+    <tr><td><kbd>Ctrl+R</kbd></td><td>Reply</td></tr>
+    <tr><td><kbd>Ctrl+Shift+R</kbd></td><td>Reply all</td></tr>
+    <tr><td><kbd>Ctrl+F</kbd></td><td>Forward</td></tr>
+    <tr><td><kbd>Enter</kbd></td><td>Open message</td></tr>
+    <tr><td><kbd>Esc</kbd></td><td>Close message, or stop searching</td></tr>
+    <tr><td><kbd>Alt+Enter</kbd></td><td>Message properties</td></tr>
+    <tr><td><kbd>Alt+Shift+Enter</kbd></td><td>All header lines</td></tr>
+    <tr><td><kbd>Left arrow</kbd> and <kbd>Right arrow</kbd></td><td>Column by column through a message in the list</td></tr>
+    <tr><td><kbd>Ctrl+Left arrow</kbd> and <kbd>Ctrl+Right arrow</kbd></td><td>Collapse and expand messages with the same subject below each other (or collapse and expand a conversation)</td></tr>
+    <tr><td><kbd>Ctrl+C</kbd></td><td>Copy a column (after left or right arrow), otherwise copy the message</td></tr>
+    <tr><td><kbd>Space</kbd></td><td>Next unread message</td></tr>
+    <tr><td><kbd>Space</kbd> in the folder list</td><td>To the first folder with unread mail from the folder you are on, on the first unread message</td></tr>
+    <tr><td><kbd>Ctrl+Q</kbd></td><td>Mark as read</td></tr>
+    <tr><td><kbd>Ctrl+U</kbd></td><td>Mark as unread</td></tr>
+    <tr><td><kbd>Ctrl+Shift+G</kbd></td><td>Flag on or off</td></tr>
+    <tr><td><kbd>Delete</kbd> or <kbd>Ctrl+D</kbd></td><td>Delete</td></tr>
+    <tr><td><kbd>Shift+Delete</kbd></td><td>Delete permanently (in the message list and in an open message)</td></tr>
+    <tr><td><kbd>Ctrl+Shift+V</kbd></td><td>Move to folder</td></tr>
+    <tr><td><kbd>F3</kbd> or <kbd>Ctrl+Shift+F</kbd></td><td>Advanced search</td></tr>
+    <tr><td><kbd>Ctrl+I</kbd> or <kbd>Ctrl+Shift+I</kbd></td><td>Back to the Inbox, wherever you are, on the message where you last were</td></tr>
+    <tr><td><kbd>Ctrl+Y</kbd></td><td>Go to folder: a list of folders to choose one</td></tr>
+    <tr><td><kbd>Ctrl+Shift+E</kbd></td><td>New folder</td></tr>
+    <tr><td><kbd>Ctrl+Shift+B</kbd></td><td>Address book</td></tr>
+    <tr><td><kbd>Ctrl+Shift+A</kbd></td><td>In a message you are reading: go to the list of attachments</td></tr>
+    <tr><td><kbd>F6</kbd> and <kbd>Shift+F6</kbd></td><td>Next and previous part of the window</td></tr>
+    <tr><td><kbd>Ctrl+Tab</kbd></td><td>Switch between the list and open messages</td></tr>
+    <tr><td><kbd>Alt+Right Arrow</kbd> and <kbd>Alt+Left Arrow</kbd></td><td>In a message you are reading: open the next and previous message from the list</td></tr>
+    <tr><td>Applications key or <kbd>Shift+F10</kbd></td><td>Context menu</td></tr>
+    <tr><td><kbd>F1</kbd></td><td>This manual</td></tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>Shortcut keys when writing a message</caption>
+  <thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead>
+  <tbody>
+    <tr><td><kbd>Alt+S</kbd> or <kbd>Ctrl+Enter</kbd></td><td>Send</td></tr>
+    <tr><td><kbd>Ctrl+S</kbd></td><td>Save as draft</td></tr>
+    <tr><td><kbd>Ctrl+Shift+A</kbd></td><td>In a new message: add an attachment</td></tr>
+    <tr><td><kbd>Ctrl+F</kbd></td><td>Search the message text</td></tr>
+    <tr><td><kbd>F3</kbd> / <kbd>Shift+F3</kbd></td><td>Find next or previous</td></tr>
+    <tr><td><kbd>Ctrl+H</kbd></td><td>Replace in the message text</td></tr>
+    <tr><td><kbd>Esc</kbd></td><td>Close</td></tr>
+  </tbody>
+</table>
+
+<p><a href="#contents">Back to the contents</a></p>
+</main>
+</body>
+</html>

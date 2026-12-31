@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; --text: #1a1a1a; --back: #fff; --link: #0645ad; --soft: #f1f1f1; --line: #bbb; --tip: #f4f7fc; }
+@media (prefers-color-scheme: dark) {
+  :root { --text: #eee; --back: #1b1b1b; --link: #9cc4ff; --soft: #2d2d2d; --line: #777; --tip: #232a35; }
+}
+body { font-family: Segoe UI, Arial, sans-serif; font-size: 1.1rem; line-height: 1.6; max-width: 46rem; margin: 1.5rem auto; padding: 0 1rem; color: var(--text); background: var(--back); overflow-wrap: break-word; }
+h1 { font-size: 1.9rem; line-height: 1.25; }
+h2 { font-size: 1.45rem; margin-top: 2.2rem; border-bottom: 2px solid var(--line); padding-bottom: .2rem; }
+h3 { font-size: 1.15rem; margin-top: 1.6rem; }
+a { color: var(--link); }
+a:focus { outline: 3px solid var(--link); outline-offset: 2px; }
+nav ul { list-style: none; margin: 0; padding: 0 0 .6rem; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; border-bottom: 1px solid var(--line); }
+nav a[aria-current] { font-weight: 600; color: var(--text); }
+kbd { font-family: inherit; font-weight: 600; background: var(--soft); border: 1px solid var(--line); border-radius: 3px; padding: 0 .3rem; white-space: nowrap; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid var(--line); padding: .4rem .6rem; text-align: left; vertical-align: top; }
+th { background: var(--soft); }
+.tip { border-left: 4px solid var(--link); padding: .3rem .8rem; background: var(--tip); }
+code { overflow-wrap: anywhere; }

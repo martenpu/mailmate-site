@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handleiding Mailmate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="index.html">Start</a></li>
+<li><a href="download.html">Downloaden</a></li>
+<li><a href="manual-nl.html" aria-current="page">Handleiding</a></li>
+<li><a href="changes.html">Wat is er nieuw</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+<li><a href="manual-en.html" lang="en" hreflang="en">English</a></li>
+</ul>
+</nav>
+<main>
+<h1>Handleiding Mailmate</h1>
+
+<p>Mailmate is een mailprogramma dat je helemaal met het toetsenbord bedient. Het is gemaakt om goed te werken met de screenreaders JAWS en NVDA. Deze handleiding gaat er ook van uit dat je alles met het toetsenbord doet.</p>
+
+<p class="tip">Lees deze pagina met de koppen-sneltoets van je screenreader: met <kbd>H</kbd> spring je naar de volgende kop, met <kbd>2</kbd> naar het volgende hoofdstuk. Met <kbd>T</kbd> spring je naar een tabel met sneltoetsen.</p>
+
+<h2 id="inhoud">Inhoud</h2>
+<ol>
+  <li><a href="#venster">Het hoofdvenster</a></li>
+  <li><a href="#account">Eerst een account toevoegen</a></li>
+  <li><a href="#ophalen">Mail ophalen en verzenden</a></li>
+  <li><a href="#lijst">De berichtenlijst</a></li>
+  <li><a href="#snelmenu">Het snelmenu: antwoorden en meer</a></li>
+  <li><a href="#eigenschappen">Eigenschappen van een bericht: Alt+Enter</a></li>
+  <li><a href="#lezen">Een bericht lezen</a></li>
+  <li><a href="#schrijven">Een bericht schrijven</a></li>
+  <li><a href="#mappen">Mappen</a></li>
+  <li><a href="#kolommen">Kolommen en sorteren</a></li>
+  <li><a href="#regels">Regels</a></li>
+  <li><a href="#opties">Opties</a></li>
+  <li><a href="#sneltoetsen">Overzicht van sneltoetsen</a></li>
+</ol>
+
+<h2 id="venster">1. Het hoofdvenster</h2>
+
+<p>Bij het opstarten staat de focus in de <strong>berichtenlijst</strong>. Het hoofdvenster bestaat uit deze delen:</p>
+
+<ul>
+  <li><strong>De menubalk</strong> bovenin. Je opent hem met <kbd>Alt</kbd> of <kbd>F10</kbd>. Met de pijltjes links en rechts ga je langs de menu's: Bestand, Bewerken, Beeld, Bericht, Extra en Help. Met pijl omlaag open je een menu. Elk menu heeft ook een eigen sneltoets, bijvoorbeeld <kbd>Alt+X</kbd> voor Extra.</li>
+  <li><strong>De mappenlijst</strong>. Daarin staan de standaardmappen Postvak IN, Postvak UIT, Verzonden items, Verwijderde items, Concepten en Geblokkeerd, en de mappen die je zelf maakt. Achter een map staat tussen haakjes het aantal ongelezen berichten.</li>
+  <li><strong>De berichtenlijst</strong> met de berichten van de gekozen map.</li>
+  <li><strong>Het voorbeeldvenster</strong> onder de lijst, met de gegevens van het bericht, de bijlagen en de berichttekst. Je kunt het uitzetten bij Extra, Opties.</li>
+  <li><strong>De statusbalk</strong> onderin, met bijvoorbeeld het aantal berichten in de map. JAWS leest hem voor met <kbd>Insert+Page Down</kbd>, NVDA met <kbd>Insert+End</kbd>.</li>
+</ul>
+
+<p>In het menu <strong>Help</strong> (<kbd>Alt+H</kbd>) vind je deze handleiding (ook met <kbd>F1</kbd>), <strong>Foutmelding of suggestie melden</strong>, <strong>Controleren op updates</strong> en <strong>Over Mailmate</strong>, met het versienummer. Kies je Foutmelding of suggestie melden, dan opent een nieuw bericht aan mailmate@kpnmail.nl. De focus staat in het onderwerp; het onderwerp en de tekst vul je zelf in.</p>
+
+<p>Mailmate kijkt bij het starten zelf of er een nieuwe versie is en downloadt die op de achtergrond. Met <strong>Controleren op updates</strong> kijk je meteen. Is er een nieuwe versie, dan hoor je dat die gedownload wordt; daarna kies je <strong>Nu bijwerken</strong> (Mailmate sluit af en start opnieuw met de nieuwe versie) of <strong>Bij volgende start</strong>. Is er geen nieuwe versie, dan meldt Mailmate: Geen update gevonden.</p>
+<p>Staat Mailmate in een beveiligde map, zoals C:\Program Files, dan is voor het bijwerken toestemming van Windows nodig. Mailmate legt dat eerst uit. Kies <strong>Doorgaan</strong> en antwoord daarna Ja op de vraag van Windows. Kies je <strong>Niet bijwerken</strong>, dan gebruik je de huidige versie en vraagt Mailmate het bij de volgende start opnieuw.</p>
+<p>Na het bijwerken meldt Mailmate naar welke versie het is bijgewerkt. Hoort er bij die versie een leesmij met uitleg over wat er nieuw is, dan zie je die tekst in een venster. De focus staat in de tekst; lees met de pijltjes. Met <strong>Sluiten</strong> of <kbd>Esc</kbd> sluit je het venster.</p>
+
+<p>Met <kbd>F6</kbd> ga je naar het volgende deel van het venster: mappenlijst, berichtenlijst, berichtgegevens en berichttekst. Met <kbd>Shift+F6</kbd> ga je terug. Ook met <kbd>Tab</kbd> en <kbd>Shift+Tab</kbd> loop je langs de delen.</p>
+
+<h2 id="account">2. Eerst een account toevoegen</h2>
+
+<p>Voordat je mail kunt ophalen, moet je een account toevoegen. Mailmate kan met <strong>IMAP</strong> en met <strong>POP3</strong> werken.</p>
+
+<ul>
+  <li><strong>IMAP</strong>: je mail blijft op de server staan. Wat je gelezen hebt of verwijdert, zie je ook op je telefoon of in webmail. Dit is meestal de beste keuze.</li>
+  <li><strong>POP3</strong>: de mail wordt naar je computer gehaald. Je kunt kiezen of hij daarna van de server verdwijnt.</li>
+</ul>
+
+<h3>Zo voeg je een account toe</h3>
+<ol>
+  <li>Druk op <kbd>Alt+X</kbd> om het menu <strong>Extra</strong> te openen.</li>
+  <li>Ga met pijl omlaag naar <strong>Accounts</strong> en druk op <kbd>Enter</kbd>. Het venster Accounts gaat open.</li>
+  <li>Ga met <kbd>Tab</kbd> naar de knop <strong>Toevoegen</strong> en druk op <kbd>Enter</kbd>, of druk meteen op <kbd>Alt+T</kbd>.</li>
+  <li>Het venster Account gaat open op het tabblad <strong>Algemeen</strong>, met de focus in het veld Accountnaam. Ga met <kbd>Tab</kbd> langs de velden en vul ze in:
+    <ul>
+      <li><strong>Accountnaam</strong>: de naam die je in lijsten ziet, bijvoorbeeld "Thuis" of "Werk". Laat je hem leeg, dan zie je het e-mailadres.</li>
+      <li><strong>Mappen voor mail</strong>: standaard staat deze keuzelijst op Alle mail komt in Postvak IN. Kies Eigen mappen voor dit account als de mail van dit account niet in het gewone Postvak IN moet komen. In de mappenlijst komt dan een map met de naam van het account, met daaronder een eigen Postvak IN, Verzonden items en Spam, en bij IMAP de mappen van de server. Wijzig je later de accountnaam, dan krijgt de map ook die naam, behalve als je de map zelf hernoemd hebt. De berichten van dit account verhuizen mee. Kies je weer Alle mail komt in Postvak IN, dan gaan ze terug. Verwijderde items, Concepten, Postvak UIT en Geblokkeerd blijven gemeenschappelijk.</li>
+      <li><strong>Aanmeldmethode</strong>: meestal "Wachtwoord of app-wachtwoord". Kies met de pijltjes.</li>
+      <li><strong>Uw naam</strong>: de naam die de ontvanger ziet als afzender.</li>
+      <li><strong>E-mailadres</strong>.</li>
+      <li><strong>Wachtwoord</strong>.</li>
+      <li><strong>Gebruikersnaam</strong>: laat leeg als die gelijk is aan je e-mailadres.</li>
+      <li><strong>Type account</strong>: IMAP of POP3. Kies met de pijltjes.</li>
+      <li><strong>Inkomende server</strong>, poort en beveiliging, en de <strong>SMTP-server</strong> voor verzenden. Deze gegevens krijg je van je provider, als Mailmate ze niet zelf heeft ingevuld.</li>
+      <li>Daarna volgen de instellingen voor IMAP of voor POP3, bijvoorbeeld hoeveel maanden mail Mailmate de eerste keer ophaalt.</li>
+    </ul>
+  </li>
+  <li>Ga met <kbd>Tab</kbd> naar de knop <strong>Account testen</strong> en druk op <kbd>Enter</kbd>, of druk op <kbd>Alt+T</kbd>. Mailmate probeert dan verbinding te maken en aan te melden bij de inkomende en de uitgaande server. Daarna krijg je een overzicht met per stap "Goed" of "Fout" en wat er misging. Lees het met de pijltjes en sluit het met <kbd>Esc</kbd>.</li>
+  <li>Bij IMAP kun je met <kbd>Ctrl+Tab</kbd> naar het tabblad <strong>Mappen</strong> gaan. Daar kies je welke mappen van de server Mailmate ophaalt. Elke regel zegt "aan" of "uit"; met de <kbd>Spatiebalk</kbd> zet je een map aan of uit. Standaard staan <strong>Postvak IN</strong> en <strong>Spam</strong> aan. Met de knop <strong>Mappen van de server ophalen</strong> (<kbd>Alt+H</kbd>) komen alle andere mappen van de server erbij, eerst uit. Mailmate houdt Postvak IN en alle mappen die aan staan gelijk met de server: verwijder of lees je een bericht hier, dan gebeurt dat ook op de server, en andersom. Verplaats je op de server een bericht naar een andere map die aan staat, dan verhuist het in Mailmate mee. De prullenbak op de server haalt Mailmate alleen op.</li>
+  <li>Met <kbd>Ctrl+Tab</kbd> ga je naar het tabblad <strong>Handtekening</strong>. Daar typ je een handtekening die onder elk nieuw bericht komt.</li>
+  <li>Ga met <kbd>Tab</kbd> naar <strong>OK</strong> en druk op <kbd>Enter</kbd>. Het account is opgeslagen.</li>
+  <li>Ga met <kbd>Tab</kbd> naar <strong>Sluiten</strong> om het venster Accounts te sluiten.</li>
+</ol>
+
+<h3>Gmail</h3>
+<p>Voor Gmail heb je een <strong>app-wachtwoord</strong> nodig. Zet in je Google-account verificatie in twee stappen aan en maak een app-wachtwoord op de pagina myaccount.google.com/apppasswords. Vul de code van 16 letters, zonder spaties, in bij Wachtwoord en kies "Wachtwoord of app-wachtwoord" als aanmeldmethode.</p>
+<p>Typ je een Gmail-adres, dan komt er na het veld Wachtwoord een link bij: <strong>App-wachtwoord maken bij Google</strong>. Ga er vanuit het wachtwoordveld met <kbd>Tab</kbd> naartoe en druk op <kbd>Enter</kbd>. De pagina van Google gaat dan open in je browser. Maak daar het app-wachtwoord, ga terug naar Mailmate met <kbd>Alt+Tab</kbd> en vul de code in bij Wachtwoord.</p>
+<p>Kies je bij Aanmeldmethode <strong>Google</strong> of <strong>Microsoft</strong>, dan meld je je aan met de knop <strong>Aanmelden in browser</strong>; een wachtwoord is dan niet nodig. Daarboven staat het vakje <strong>Eigen client-ID en client secret gebruiken</strong> (bij Microsoft: Eigen client-ID gebruiken). Laat dat uit, tenzij je een eigen project bij Google Cloud of een eigen registratie bij Microsoft hebt. Pas als je het aanzet, komen de velden OAuth client-ID en (bij Google) OAuth client secret tevoorschijn. Heeft Mailmate zelf nog geen client-ID voor Microsoft, dan staat het vakje bij Microsoft meteen aan.</p>
+
+<h3>Een account wijzigen of verwijderen</h3>
+<p>Ga in het venster Accounts met de pijltjes naar het account. Met <kbd>Alt+E</kbd> open je de Eigenschappen, met <kbd>Alt+D</kbd> verwijder je het account. Je berichten blijven dan bewaard.</p>
+<p>Heb je meer dan één account, dan kies je met <kbd>Alt+S</kbd> (<strong>Als standaard instellen</strong>) het standaardaccount. In de lijst staat daarna "(standaard)" achter de naam. Mailmate verstuurt met het standaardaccount als het niet uit een bericht kan afleiden welk account erbij hoort. Stel je niets in, dan is het eerste account de standaard.</p>
+
+<h2 id="ophalen">3. Mail ophalen en verzenden</h2>
+<p>Met <kbd>F5</kbd> of <kbd>Ctrl+M</kbd> verzend je de berichten in Postvak UIT en haal je nieuwe mail op. Bij het opstarten haalt Mailmate meteen mail op, en daarna vanzelf om de zoveel minuten. Dat stel je in bij Extra, Opties.</p>
+<p>Met <kbd>Shift+F5</kbd> (Extra, <strong>Verzend berichten</strong>) verstuur je alleen wat in Postvak UIT staat. Met <kbd>Ctrl+Shift+F5</kbd> (Extra, <strong>Stop verzenden en ontvangen</strong>) breek je het verzenden en ophalen af. Wat nog niet verzonden is, blijft in Postvak UIT en gaat de volgende keer mee.</p>
+<p>Bijlagen mogen samen hoogstens 150 MB zijn. Boven 25 MB vraagt Mailmate of je de bijlage toch wilt toevoegen, want veel mailservers weigeren zulke grote berichten.</p>
+<p>Bij nieuwe mail hoor je een geluid. Je kunt Mailmate ook laten melden hoeveel nieuwe berichten er zijn. In de statusregel kun je dit ook nog eens nalezen: met <kbd>Insert+Page Down</kbd> in JAWS of <kbd>Insert+End</kbd> in NVDA.</p>
+
+<h2 id="lijst">4. De berichtenlijst</h2>
+
+<p>Met pijl omlaag en pijl omhoog ga je langs de berichten. Je screenreader leest bij elk bericht de kolommen voor, bijvoorbeeld de status, de afzender, het onderwerp en de datum. Bij de status hoor je of een bericht ongelezen, beantwoord of doorgestuurd is; is er niets te melden, dan is de status leeg. Sta je al bovenaan of onderaan, dan hoor je een piepje. Met <kbd>Shift</kbd> erbij selecteer je meer berichten; ook dan hoor je een piepje als je niet verder kunt.</p>
+
+<h3>Kolom voor kolom</h3>
+<p>Met <kbd>Pijl rechts</kbd> en <kbd>Pijl links</kbd> ga je in een bericht van kolom naar kolom. Je hoort dan alleen die kolom, bijvoorbeeld "Onderwerp: Vergadering dinsdag". Ga je daarna met pijl omhoog of omlaag naar een ander bericht, dan blijf je in dezelfde kolom.</p>
+<p>Druk op <kbd>Ctrl+C</kbd> om de tekst van die kolom te kopiëren, bijvoorbeeld het onderwerp of de afzender. Bij de afzender kopieer je de naam en het e-mailadres, bijvoorbeeld "Jan Jansen &lt;jan@voorbeeld.nl&gt;". Heb je niet eerst met pijl links of rechts een kolom gekozen, dan kopieert <kbd>Ctrl+C</kbd> het hele bericht. Dat kun je dan met <kbd>Ctrl+V</kbd> in een andere map plakken. Plak je het in een map op je computer, bijvoorbeeld in Verkenner, dan wordt het een zogenaamd .eml-bestand. Zo'n bestand kun je met de meeste mailprogramma's openen.</p>
+
+<h3>Handige toetsen in de lijst</h3>
+<ul>
+  <li><kbd>Enter</kbd>: het bericht openen.</li>
+  <li><kbd>Spatie</kbd>: naar het volgende ongelezen bericht. <kbd>Shift+Spatie</kbd>: naar het vorige. Zijn er in deze map geen meer, dan vraagt Mailmate of je naar een andere map met ongelezen berichten wilt.</li>
+  <li><kbd>Ctrl+Q</kbd>: markeren als gelezen. <kbd>Ctrl+U</kbd>: markeren als ongelezen.</li>
+  <li><kbd>Delete</kbd>: verwijderen. Het bericht gaat naar Verwijderde items. Daar staat het laatst verwijderde bericht bovenaan, zodat je het snel terugvindt. In de lijst kom je op het volgende bericht, en is dat er niet, op het vorige. Dat geldt ook als je veel berichten tegelijk verwijdert.</li>
+  <li><kbd>Shift+Delete</kbd> in de berichtenlijst, of in een bericht dat je met Enter hebt geopend: permanent verwijderen, in elke map. Mailmate vraagt eerst of je het bericht permanent wilt verwijderen. Kies je Ja, dan is het bericht weg en komt het niet in Verwijderde items. Dit kan niet ongedaan worden gemaakt.</li>
+  <li><kbd>Ctrl+Shift+V</kbd>: verplaatsen naar een andere map.</li>
+  <li><kbd>Ctrl+Shift+G</kbd>: een vlag aan- of uitzetten.</li>
+  <li><kbd>Ctrl+A</kbd>: alle berichten selecteren.</li>
+  <li><kbd>F3</kbd> of <kbd>Ctrl+Shift+F</kbd>: uitgebreid zoeken. Mailmate zoekt in de map waar je staat en in de mappen daaronder. Sta je op <strong>Lokale mappen</strong>, dan zoekt Mailmate in alle mappen. In de keuzelijst <strong>Zoeken in</strong> kun je iets anders kiezen, zoals <strong>Alle mappen</strong>. Bij <strong>Woorden ergens</strong> mag elk woord op een andere plek staan; zet je de woorden tussen aanhalingstekens, dan moeten ze precies zo na elkaar staan. Met <kbd>Esc</kbd> stop je het zoeken.</li>
+</ul>
+
+<h2 id="snelmenu">5. Het snelmenu: antwoorden en meer</h2>
+
+<p>Druk in de berichtenlijst op de <strong>toepassingstoets</strong> of op <kbd>Shift+F10</kbd>. Er gaat een menu open bij het bericht waar je op staat. Ga met de pijltjes langs de keuzes en druk op <kbd>Enter</kbd>, of druk op de onderstreepte letter.</p>
+
+<table>
+  <caption>Keuzes in het snelmenu van de berichtenlijst</caption>
+  <thead><tr><th scope="col">Keuze</th><th scope="col">Wat het doet</th><th scope="col">Sneltoets</th></tr></thead>
+  <tbody>
+    <tr><td>Openen</td><td>Het bericht openen om te lezen.</td><td><kbd>Enter</kbd></td></tr>
+    <tr><td>Beantwoorden</td><td>Een antwoord aan de afzender schrijven.</td><td><kbd>Ctrl+R</kbd></td></tr>
+    <tr><td>Allen beantwoorden</td><td>Een antwoord aan de afzender en aan iedereen in Aan en CC.</td><td><kbd>Ctrl+Shift+R</kbd></td></tr>
+    <tr><td>Doorsturen</td><td>Het bericht naar iemand anders sturen, met de bijlagen.</td><td><kbd>Ctrl+F</kbd></td></tr>
+    <tr><td>Eigenschappen</td><td>De belangrijkste gegevens van het bericht bekijken (zie hoofdstuk 6).</td><td><kbd>Alt+Enter</kbd></td></tr>
+    <tr><td>Zet afzender in adresboek</td><td>De afzender in je adresboek zetten. Je kunt naam en adres eerst nog aanpassen.</td><td></td></tr>
+    <tr><td>Regel maken van deze mail</td><td>Een regel maken voor berichten zoals dit, bijvoorbeeld om ze altijd naar een map te verplaatsen (zie hoofdstuk 11).</td><td></td></tr>
+    <tr><td>Afzender blokkeren</td><td>Berichten van deze afzender voortaan naar de map Geblokkeerd laten gaan.</td><td></td></tr>
+  <tr><td>Geen spam</td><td>In de map Spam: het bericht gaat naar Postvak IN, en een markering zoals [SPAM] vooraan in het onderwerp verdwijnt. Bij IMAP gaat het bij het volgende ophalen ook bij je provider terug naar Postvak IN, zodat het spamfilter daar ervan kan leren. In andere mappen staat Geen spam in het menu als het onderwerp met zo'n markering begint, bijvoorbeeld [SPAM], ***SPAM*** of [Junk]. Dan verdwijnt alleen de markering en blijft het bericht staan. Staat ook in het menu Bewerken.</td><td></td></tr>
+    <tr><td>Kopiëren, Knippen, Plakken</td><td>Berichten kopiëren of verplaatsen naar een andere map: kopieer of knip hier, ga naar de map en plak.</td><td><kbd>Ctrl+X</kbd>, <kbd>Ctrl+V</kbd></td></tr>
+    <tr><td>Verplaatsen naar map</td><td>Een map kiezen om het bericht naartoe te verplaatsen.</td><td><kbd>Ctrl+Shift+V</kbd></td></tr>
+    <tr><td>Verwijderen</td><td>Het bericht naar Verwijderde items verplaatsen.</td><td><kbd>Delete</kbd></td></tr>
+  </tbody>
+</table>
+
+<p>Ook in de berichttekst en in de lijst met bijlagen werkt de toepassingstoets, met de keuzes die daar handig zijn, zoals kopiëren, een bijlage opslaan of een bijlage openen.</p>
+
+<h2 id="eigenschappen">6. Eigenschappen van een bericht: Alt+Enter</h2>
+
+<p>Druk in de berichtenlijst, of in een geopend bericht, op <kbd>Alt+Enter</kbd>. Er gaat een venster open met de gegevens van het bericht, één gegeven per regel. Lees ze met pijl omlaag en pijl omhoog. Met <kbd>Esc</kbd> sluit je het venster weer.</p>
+
+<p>Je vindt er onder andere:</p>
+<ul>
+  <li><strong>Van</strong>, <strong>Aan</strong> en <strong>CC</strong>: wie het bericht stuurde en naar wie het ging, met de e-mailadressen.</li>
+  <li><strong>Antwoord aan</strong>: naar welk adres een antwoord gaat. Bij mailinglijsten is dat vaak de lijst, niet de afzender.</li>
+  <li><strong>Onderwerp</strong> en <strong>Datum</strong>, met de dag van de week.</li>
+  <li><strong>Account</strong> en <strong>Map</strong>: bij welk account het bericht binnenkwam en in welke map het staat.</li>
+  <li><strong>Vlag</strong>, <strong>Status</strong> (gelezen of ongelezen) en <strong>Grootte</strong>.</li>
+  <li><strong>Berichtindeling</strong> (HTML of platte tekst) en het aantal <strong>bijlagen</strong>.</li>
+</ul>
+
+<p>Wil je alle technische kopregels zien, zoals Received en List-Id, druk dan op <kbd>Alt+Shift+Enter</kbd>.</p>
+
+<h2 id="lezen">7. Een bericht lezen</h2>
+<p>Druk in de lijst op <kbd>Enter</kbd> om een bericht te openen. Het opent in een eigen tabblad, of in een nieuw venster als je dat bij Extra, Opties hebt gekozen. De focus staat in de berichttekst. Lees met de leestoetsen van je screenreader.</p>
+<ul>
+  <li><kbd>Esc</kbd>: het bericht sluiten en terug naar de lijst.</li>
+  <li><kbd>Ctrl+Tab</kbd> en <kbd>Ctrl+Shift+Tab</kbd>: wisselen tussen de berichtenlijst en geopende berichten. <kbd>Ctrl+Shift+F4</kbd> sluit alle geopende berichten.</li>
+  <li><kbd>Alt+Pijl rechts</kbd> en <kbd>Alt+Pijl links</kbd>: het bericht sluiten en meteen het volgende of vorige bericht uit de lijst openen, gelezen of niet.</li>
+  <li><kbd>Ctrl+Shift+A</kbd>: naar de lijst met bijlagen. Daar open je een bijlage met <kbd>Enter</kbd> en sla je hem op met <kbd>Ctrl+S</kbd>. Bij programma's, scripts en Office-bestanden met macro's vraagt Mailmate eerst of je ze echt wilt openen. Word en Excel openen een bijlage in Beveiligde weergave; wil je hem bewerken, kies dan in Word of Excel Bewerken inschakelen.</li>
+  <li><strong>Misleidende links</strong>: staat er in de tekst van een link een webadres, maar gaat de link naar een andere website, dan vraagt Mailmate eerst of je hem wilt openen. Je hoort welk adres in de tekst staat en waar de link echt heen gaat. Vertrouw je de mail niet, kies dan Nee. Bij nieuwsbrieven komt dit vaker voor, ook als er niets mis is. Een link met gewone woorden, zoals "klik hier", geeft geen waarschuwing. Met Openen in browser klik je in de browser zelf; daar controleert Mailmate de links niet.</li>
+  <li><kbd>Shift+Tab</kbd> vanuit de tekst: naar de bijlagen en daarna de velden <strong>BCC</strong>, <strong>CC</strong>, <strong>Aan</strong> en <strong>Van</strong>. Met <kbd>Tab</kbd> ga je terug. CC en BCC staan er alleen als ze zijn ingevuld. BCC zie je bijna alleen bij berichten die je zelf verzonden hebt.</li>
+  <li><kbd>F6</kbd>: naar de lijst <strong>Berichtgegevens</strong>, met één adres per regel en daaronder de datum, het onderwerp en de bijlagen. Met <kbd>Shift+F6</kbd> ga je terug naar de tekst.</li>
+  <li><kbd>Enter</kbd> op een adres, in die lijst of in een van de velden: een menu met <strong>Bericht maken aan dit adres</strong>, <strong>Adres kopiëren</strong> en <strong>Zet in adresboek</strong>. Staan er meer adressen in een veld, dan geldt het adres waar de cursor staat.</li>
+  <li><kbd>Spatie</kbd> (in de tekstweergave): naar het volgende ongelezen bericht.</li>
+</ul>
+<p>Bij Beeld kun je de <strong>Tekstweergave</strong> aanzetten. Dan zie je elk bericht als platte tekst. Ook kies je daar of afbeeldingen van internet worden geladen.</p>
+
+<h2 id="schrijven">8. Een bericht schrijven</h2>
+<p>Druk op <kbd>Ctrl+N</kbd> voor een nieuw bericht. De focus staat in het veld <strong>Aan</strong>. Ga met <kbd>Tab</kbd> naar CC, BCC, Onderwerp en de berichttekst. Met <kbd>Shift+Tab</kbd> vanuit Aan kom je bij <strong>Van</strong> (het account waarmee je verzendt), dan de knop <strong>Verzenden</strong> en dan de lijst <strong>Bijlagen</strong>.</p>
+<p>Druk je in het veld Aan op <kbd>Shift+Tab</kbd>, dan sta je in de keuzelijst <strong>Van</strong>. Daar kies je met pijl omhoog en omlaag met welk account je verstuurt. Mailmate kiest zelf al het juiste account:</p>
+<ul>
+  <li>Bij beantwoorden en doorsturen: het account waarmee de mail binnenkwam.</li>
+  <li>Bij een nieuw bericht: het standaardaccount (zie Extra, Accounts).</li>
+  <li>Bij een concept: het account waarmee je het concept begon.</li>
+</ul>
+<p>Typ je in Aan, CC of BCC de eerste letters van een naam of adres, dan stelt Mailmate adressen voor uit je adresboek en uit adressen die je eerder gebruikte.</p>
+<ul>
+  <li><kbd>Alt+S</kbd> of <kbd>Ctrl+Enter</kbd>: verzenden.</li>
+  <li><kbd>Ctrl+S</kbd>: opslaan als concept in de map Concepten.</li>
+  <li><kbd>Ctrl+Shift+A</kbd>: een bijlage toevoegen. Met <kbd>Delete</kbd> in de lijst Bijlagen haal je er een weg.</li>
+  <li>Een bestand mailen vanuit de Verkenner: druk op het bestand op <kbd>Shift+F10</kbd>, kies Kopiëren naar en dan Mailmate. Er opent een nieuw bericht met het bestand als bijlage. Je kunt ook meer bestanden selecteren. Zet Mailmate eerst in dat menu met de knop <strong>Mailmate in menu Kopiëren naar</strong>, bij Extra, Opties, Algemeen.</li>
+  <li><kbd>Ctrl+V</kbd> met bestanden op het klembord: kopieer bijvoorbeeld in de Verkenner een of meer bestanden met <kbd>Ctrl+C</kbd> en plak ze in de berichttekst. Ze komen in de lijst Bijlagen en gaan mee met je mail.</li>
+  <li><kbd>Ctrl+V</kbd> met een afbeelding op het klembord, zoals een schermafdruk met <kbd>Print Screen</kbd>: de afbeelding gaat mee als bijlage, een PNG-bestand met de datum en tijd in de naam.</li>
+  <li><kbd>Esc</kbd>: het venster sluiten. Heb je iets veranderd, dan vraagt Mailmate of je het als concept wilt bewaren.</li>
+</ul>
+<p>Mailmate bewaart een bericht dat je schrijft ook vanzelf, standaard om de twee minuten, in de map <strong>Concepten</strong>. Gaat er iets mis, dan open je het daar met <kbd>Enter</kbd> en schrijf je verder.</p>
+<p>In het menu <strong>Opties</strong> (<kbd>Alt+P</kbd>) kies je <strong>Verzenden als HTML</strong> of <strong>Verzenden als platte tekst</strong>. Standaard is HTML; je keuze geldt alleen voor het bericht dat je op dat moment schrijft. Bij HTML gaat je bericht weg met lettertype en met je opgemaakte handtekening. Je typt zelf altijd gewone tekst.</p>
+<p><strong>Zoeken en vervangen.</strong> In het menu <strong>Bewerken</strong> (<kbd>Alt+W</kbd>) van een nieuw bericht staan:</p>
+<ul>
+  <li><kbd>Ctrl+F</kbd>: zoeken. Typ het woord en druk op <kbd>Enter</kbd>. Je staat dan in de tekst op het gevonden woord. Mailmate zoekt vanaf de cursor, en daarna vanaf het begin.</li>
+  <li><kbd>F3</kbd>: het volgende zoeken. <kbd>Shift+F3</kbd>: het vorige. Je hoort de regel waarin het woord staat.</li>
+  <li><kbd>Ctrl+H</kbd>: vervangen, vanaf het begin van je bericht. Vul in wat je zoekt en waardoor je het wilt vervangen. Met <kbd>Enter</kbd> ga je naar de volgende plek en hoor je de regel. <kbd>Alt+V</kbd> vervangt en gaat door naar de volgende; met <kbd>Enter</kbd> sla je hem over. <kbd>Alt+A</kbd> vervangt alles in een keer. In het geciteerde bericht en de handtekening vervangt Mailmate niets.</li>
+</ul>
+<p><strong>Spellingscontrole.</strong> Mailmate gebruikt de woordenlijst van Windows. Aan- en uitzetten doe je in Extra, Opties, op het tabblad <strong>Spelling</strong>; daar kies je ook de taal.</p>
+<ul>
+  <li><kbd>F7</kbd> (of Opties, Spelling controleren): een venster loopt de fouten een voor een langs. De focus staat op de lijst met voorstellen; de schermlezer noemt het foute woord en het eerste voorstel. <kbd>Enter</kbd> vervangt. Verder: Alles vervangen, Negeren, Alles negeren en Toevoegen aan woordenlijst. In <strong>Vervangen door</strong> typ je zelf een verbetering. Het geciteerde oorspronkelijke bericht en de handtekening worden niet gecontroleerd.</li>
+  <li>Tijdens het typen zegt de schermlezer "verkeerd gespeld" na een spatie, Enter of leesteken achter een fout woord (uit te zetten).</li>
+  <li>Toepassingstoets of <kbd>Shift+F10</kbd> in de berichttekst: staat de cursor op een fout woord, dan staan de voorstellen bovenaan het snelmenu, met Alles negeren en Toevoegen aan woordenlijst. Verder Spelling controleren, Ongedaan maken, Knippen, Kopiëren, Plakken, Verwijderen en Alles selecteren.</li>
+  <li>Met "Spelling controleren vóór verzenden" (standaard uit) komt bij Verzenden eerst de controle, als er fouten zijn.</li>
+</ul>
+
+<h3 id="adresboek">Het adresboek</h3>
+<p>Open het adresboek met <kbd>Ctrl+Shift+B</kbd> (of Extra, Adresboek). Elk adres staat als eigen regel in de lijst. Met <kbd>Alt</kbd> open je het menu <strong>Adresboek</strong>; daar staan ook de sneltoetsen.</p>
+<ul>
+  <li><kbd>Enter</kbd> of <strong>Bericht maken</strong>: een bericht aan de gekozen adressen.</li>
+  <li><kbd>Ctrl+N</kbd>: een nieuwe contactpersoon. <kbd>Ctrl+Shift+N</kbd>: nog een e-mailadres bij de gekozen contactpersoon (ook in het venster Wijzigen).</li>
+  <li><kbd>F2</kbd>: wijzigen. <kbd>Delete</kbd>: verwijderen.</li>
+  <li><kbd>F3</kbd>: zoeken, zoals bij de berichten. Vul woorden, een naam of een e-mailadres in. De lijst toont dan alleen wat gevonden is; <kbd>Esc</kbd> stopt het zoeken, een tweede <kbd>Esc</kbd> sluit het adresboek.</li>
+  <li><strong>Sorteren</strong> (<kbd>Alt+O</kbd>, of in het menu): alfabetisch, laatst toegevoegd bovenaan, of groepen bovenaan. <strong>Groepen bovenaan</strong> staat er alleen als je een groep hebt; je komt dan meteen op de eerste groep. Kies in de keuzelijst met de pijltjes en druk op <kbd>Enter</kbd>: de lijst wordt gesorteerd en je staat er meteen in. Met <kbd>Tab</kbd> wordt de lijst ook gesorteerd en ga je naar de volgende knop.</li>
+</ul>
+<h4>Meer adresboeken</h4>
+<p>Je kunt meer adresboeken maken, bijvoorbeeld voor familie, vrienden of werk. Het adresboek opent in de lijst contactpersonen van het adresboek dat je het laatst gekozen hebt; de eerste keer is dat het <strong>Standaard adresboek</strong>.</p>
+<ul>
+  <li>Met <kbd>Shift+Tab</kbd> vanuit de contactpersonen kom je in de keuzelijst <strong>Adresboek</strong> (<kbd>Alt+K</kbd>). Achter elke naam staat hoeveel contactpersonen erin staan. Kies met de pijltjes een adresboek. Druk dan op <kbd>Enter</kbd>: de contactpersonen van dat adresboek komen in de lijst en je staat er meteen in. Met <kbd>Tab</kbd> gebeurt hetzelfde. Zolang je met de pijltjes kiest, verandert de lijst met contactpersonen nog niet.</li>
+  <li>In die keuzelijst: applicatietoets (of <kbd>Shift+F10</kbd>), <strong>Nieuw adresboek</strong> maakt een nieuw adresboek. <kbd>F2</kbd> geeft het een andere naam. <kbd>Delete</kbd> verwijdert het, met de contactpersonen die erin staan; Mailmate vraagt het eerst. Het Standaard adresboek kun je niet verwijderen of hernoemen.</li>
+  <li>Hetzelfde staat in het menu <strong>Adresboek</strong>: Nieuw adresboek, Adresboek hernoemen en Adresboek verwijderen.</li>
+  <li>Iemand staat er twee keer in: druk op de dubbele regel op de applicatietoets en kies <strong>Toevoegen aan bestaande contactpersoon</strong>. Het staat ook in het menu Adresboek. Je staat dan in een lijst, op de naam die er het meest op lijkt; kies zo nodig een ander en druk op <kbd>Enter</kbd>. Alle adressen van de dubbele komen erbij en de dubbele verdwijnt. De naam van de gekozen contactpersoon blijft. Bij Naamgeving kun je invullen waar het adres voor is, zoals Werk. Groepen blijven kloppen.</li>
+  <li>Een contactpersoon naar een ander adresboek: kies hem in de lijst, druk op de applicatietoets (of klik met rechts) en kies <strong>Verplaatsen naar adresboek</strong>. Het staat ook in het menu Adresboek. Kies het adresboek met de pijltjes en druk op <kbd>Enter</kbd>. Je kunt ook meer contactpersonen tegelijk kiezen (met <kbd>Shift</kbd> of <kbd>Ctrl</kbd>). In het snelmenu van de lijst staan ook Bericht maken, Wijzigen, E-mailadres toevoegen, Verwijderen en Nieuwe contactpersoon.</li>
+  <li>Een nieuwe contactpersoon (<kbd>Ctrl+N</kbd>) komt in het adresboek dat gekozen is. Bij <strong>Zet afzender in adresboek</strong> vraagt Mailmate daarna in welk adresboek de contactpersoon komt: kies met de pijltjes en druk op <kbd>Enter</kbd>. Heb je alleen het Standaard adresboek, dan komt die vraag niet. Adressen die Mailmate automatisch toevoegt bij antwoorden komen in het actieve adresboek: het adresboek dat je het laatst in het adresboek gekozen hebt.</li>
+  <li>Bij het typen in Aan, CC en BCC stelt Mailmate adressen voor uit alle adresboeken.</li>
+</ul>
+<h4>Groepen</h4>
+<p>Met een groep stuur je een mail in &eacute;&eacute;n keer aan meer mensen, bijvoorbeeld een club. Een groep staat als gewone regel in de lijst contactpersonen: &quot;Wandelclub, groep, 8 personen&quot;.</p>
+<ul>
+  <li><kbd>Ctrl+G</kbd>: een nieuwe groep. Vul een naam in en kies <strong>Leden toevoegen</strong>. Zet met <kbd>Spatie</kbd> een vinkje bij wie erin moet. In het vak <strong>Zoeken</strong> maak je de lijst korter; met <kbd>Enter</kbd> ga je naar wat gevonden is.</li>
+  <li>Sneller: kies in het adresboek contactpersonen met <kbd>Shift</kbd> of <kbd>Ctrl</kbd>, druk op de applicatietoets en kies <strong>Toevoegen aan groep</strong>.</li>
+  <li><kbd>F2</kbd> wijzigt de groep, <kbd>Delete</kbd> verwijdert hem. De contactpersonen blijven staan. In het groepsvenster haalt <kbd>Delete</kbd> iemand uit de groep. Wijzig je het adres van een contactpersoon, dan klopt de groep vanzelf.</li>
+  <li><kbd>Enter</kbd> op de groep: een bericht aan alle leden. Je kunt ook in Aan, CC of BCC de eerste letters van de groep typen en op <kbd>Enter</kbd> drukken. In het veld staat dan alleen de naam van de groep; bij het verzenden gebruikt Mailmate de adressen van de leden.</li>
+  <li>Applicatietoets (of <kbd>Shift+F10</kbd>) in dat veld: <strong>Leden van de groep bekijken</strong> toont wie erin zitten. <strong>Groep uitklappen in losse adressen</strong> zet de adressen zelf in het veld, zodat je er voor deze mail iemand uit kunt halen.</li>
+  <li><strong>Adressen verbergen voor elkaar (in BCC)</strong> staat standaard aan: de leden komen dan in BCC en zien elkaars adres niet. Kies je de groep zelf in Aan of CC, dan vraagt Mailmate of ze naar BCC moeten.</li>
+  <li>Bij 50 leden of meer waarschuwt Mailmate: veel providers beperken het aantal ontvangers per mail.</li>
+</ul>
+<h4>Contactpersonen importeren</h4>
+<p>Kies eerst het adresboek waar de contactpersonen in moeten komen. Kies dan in het menu <strong>Adresboek, Importeren</strong>: <strong>vCard-bestanden (.vcf)</strong>, <strong>Map met vCards</strong> (alle .vcf-bestanden in een map, ook in submappen) of <strong>Adresboek (.csv)</strong> (een export uit Outlook of Thunderbird). Wie al in dat adresboek staat, wordt overgeslagen; staat er een nieuw adres bij iemand die er al in staat, dan komt dat adres erbij.</p>
+<p>In Extra, Opties kun je <strong>Automatisch toevoegen aan adresboek bij antwoorden</strong> aanzetten. Bij Beantwoorden komt de afzender in het adresboek, bij Allen beantwoorden ook de andere adressen, als ze er nog niet in staan. Beantwoord je je eigen mail, dan kom je zelf ook in het adresboek. Met Sorteren, Laatst toegevoegd zie je ze bovenaan.</p>
+<p>Als je in Aan, CC of BCC typt, stelt Mailmate ook adressen voor waar je eerder aan geschreven hebt, ook als ze niet in het adresboek staan. Met de knop <strong>Recente adressen wissen</strong> in <strong>Extra, Opties</strong> maak je die lijst leeg. Mailmate vraagt eerst of je dat echt wilt. Het adresboek blijft zoals het is.</p>
+
+<h2 id="mappen">9. Mappen</h2>
+<p>Ga met <kbd>Shift+Tab</kbd> of <kbd>F6</kbd> naar de mappenlijst. Kies een map met de pijltjes en druk op <kbd>Enter</kbd>: de focus gaat dan naar de berichten in die map.</p>
+<ul>
+  <li><kbd>Ctrl+I</kbd> of <kbd>Ctrl+Shift+I</kbd>: terug naar Postvak IN, waar je ook bent. De focus komt op het bericht waar je daar het laatst stond. <kbd>Ctrl+Y</kbd>: een lijst met de mappen, zonder de submappen van een samengevouwen map; kies een map met de pijltjes en druk op <kbd>Enter</kbd> om erheen te gaan.</li>
+  <li><kbd>Spatie</kbd> in de mappenlijst: naar de eerste map met ongelezen mail, te beginnen bij de map waar je staat en dan verder naar beneden (onderaan gaat het bovenaan verder). Verwijderde items, Spam en Geblokkeerd worden overgeslagen. De focus komt in de berichtenlijst op het eerste ongelezen bericht.</li>
+  <li><kbd>Ctrl+Shift+E</kbd>: een nieuwe map maken. In de mappenlijst kan dat ook via de toepassingstoets, dan komt de nieuwe map in de gekozen map.</li>
+  <li><kbd>Pijl links</kbd> op een map met submappen vouwt hem samen, <kbd>Pijl rechts</kbd> vouwt hem uit. Dat kan ook via de toepassingstoets, met <strong>Samenvouwen</strong> of <strong>Uitvouwen</strong>. Mailmate onthoudt dit, ook na opnieuw starten.</li>
+  <li><kbd>F2</kbd> in de mappenlijst: een map hernoemen. <kbd>Delete</kbd>: een map verwijderen. De berichten gaan dan naar Verwijderde items. Blijft de map gelijk met een IMAP-server, dan vraagt Mailmate of hij ook op de server weg moet. Kies je Ja, dan gaan de berichten daar eerst naar de prullenbak.</li>
+  <li>Een hele map met .eml- of .msg-bestanden overzetten, ook als het er honderdduizenden zijn: kies Bestand, Importeren, <b>Hele map met berichten</b> en kies de map. Mailmate telt eerst de berichten. Kies dan waar ze komen en hoe ze verdeeld worden. Standaard worden submappen mappen in Mailmate, en verdeelt Mailmate een map met meer dan 10.000 berichten per jaar en met meer dan 100.000 per maand. Je hoort de voortgang. Met Stoppen of <kbd>Escape</kbd> breek je af; importeer je dezelfde map later nog eens, dan gaat Mailmate verder waar het gebleven was. De bestanden zelf blijven staan. Tip: zet een heel groot archief in een eigen profiel, met Extra, Opties, Geavanceerd, Locatie gegevens. Dan blijft je gewone mail snel.</li>
+<li>Mail uit Outlook classic overzetten: maak in Outlook een export naar een .pst-bestand (Bestand, Openen en exporteren, Importeren/exporteren, Exporteren naar een bestand, Outlook-gegevensbestand). Kies daarna in Mailmate Bestand, <b>Importeren uit Outlook (.pst)</b> en kies het bestand. Kies waar de berichten komen: in de mappen van Mailmate (Postvak IN bij Postvak IN, Verzonden items bij Verzonden items, enzovoort; Ongewenste e-mail gaat naar Spam en Postvak UIT naar Concepten), of samen onder een nieuwe map. Andere mappen uit Outlook worden eigen mappen met dezelfde naam. Kies Importeren. Je hoort de voortgang in het vak Status; met Stoppen breek je af. Gelezen, ongelezen en vlaggen blijven zoals ze in Outlook waren. Agenda, contactpersonen, taken en notities worden niet geïmporteerd. Berichten die er al staan, worden overgeslagen, dus je kunt hetzelfde bestand gerust nog eens importeren. Is Outlook nog open met dit bestand, sluit Outlook dan eerst.</li>
+</ul>
+
+<h2 id="kolommen">10. Kolommen en sorteren</h2>
+<p>Bij <strong>Beeld, Kolommen</strong> kies je welke kolommen je ziet en in welke volgorde. Elke regel zegt "aan" of "uit". Met de <kbd>Spatiebalk</kbd> zet je een kolom aan of uit. Met <kbd>Ctrl+Pijl omhoog</kbd> en <kbd>Ctrl+Pijl omlaag</kbd> verplaats je een kolom.</p>
+<p>De kolommen gelden voor de map waarin je staat. Zet je het vakje <strong>Deze kolomvolgorde toepassen op alle mappen</strong> aan, dan krijgen alle mappen dezelfde volgorde. In Verzonden items en Concepten staat <strong>Aan</strong> in plaats van Van, want daar ben je zelf de afzender. De knop <strong>Standaard</strong> zet de kolommen terug.</p>
+<p>Bij <strong>Beeld, Sorteren</strong> sorteer je op datum, afzender of onderwerp, van A tot Z of van Z tot A (bij datum: oudste eerst of nieuwste eerst). Net als de kolommen geldt dat alleen voor de map waar je staat; de andere mappen houden hun eigen sortering. Wil je dezelfde sortering in alle mappen, kies dan <strong>Beeld, Sorteren, Deze sortering toepassen op alle mappen</strong>. Bij <strong>Beeld, Groeperen</strong> kun je berichten als conversaties groeperen. Pijl rechts klapt een conversatie dan open, pijl links klapt hem dicht.</p>
+<p>Sorteer je op datum (zonder conversaties) en staan er meerdere berichten met hetzelfde onderwerp direct onder elkaar, dan klap je die in met <kbd>Ctrl+Pijl links</kbd>. Je ziet dan alleen het nieuwste bericht, met bijvoorbeeld &quot;10 berichten, samengevouwen&quot; ervoor. Met <kbd>Ctrl+Pijl rechts</kbd> klap je ze weer uit. Een ingeklapte reeks blijft ingeklapt, ook als er nieuwe mail binnenkomt. Druk je op een ingeklapte reeks op <kbd>Del</kbd> of <kbd>Shift+Del</kbd>, dan verwijder je de hele reeks.</p>
+<p>Wil je alle berichten over een onderwerp bij elkaar zien, druk dan op <kbd>Ctrl+W</kbd>, of kies <strong>Toon alle berichten over dit onderwerp</strong> in het menu <strong>Bericht</strong> of na de toepassingstoets op een bericht. Mailmate zoekt meteen in de huidige map. Je krijgt een lijst met alle berichten met hetzelfde onderwerp, nieuwste bovenaan. &quot;Re:&quot;, &quot;Antw:&quot;, &quot;Fwd:&quot; en een lijstnaam zoals &quot;[Jaws]&quot; tellen niet mee. Met <kbd>Esc</kbd> ga je terug naar de map.</p>
+
+<h2 id="regels">11. Regels</h2>
+<p>Met een regel doet Mailmate iets vanzelf met binnenkomende mail, bijvoorbeeld berichten van een mailinglijst naar een eigen map verplaatsen.</p>
+<ol>
+  <li>Ga in de lijst naar een bericht, druk op de toepassingstoets en kies <strong>Regel maken van deze mail</strong>. Je kunt ook <kbd>Alt+X</kbd> drukken en <strong>Regels</strong> kiezen, en daarna <strong>Nieuw</strong>.</li>
+  <li>Geef de regel een naam. Ga met <kbd>Tab</kbd> langs de voorwaarden. Zet met de <kbd>Spatiebalk</kbd> een vakje aan, bijvoorbeeld "Afzender bevat". Met <kbd>Tab</kbd> kom je dan in het tekstveld eronder.</li>
+  <li>Kies wat er moet gebeuren, bijvoorbeeld "Verplaatsen naar map". Met de knop Kies map kies je de map, of maak je een nieuwe.</li>
+  <li>Onder <strong>Geavanceerde voorwaarden en acties</strong> vind je meer, zoals "Heeft bijlagen" of "Specifieke regel uit de header bevat". Bij die laatste kies je een veld uit de kopregels, bijvoorbeeld List-Id, en met <kbd>Tab</kbd> pas je de waarde aan.</li>
+  <li>Ga met <kbd>Tab</kbd> naar <strong>Opslaan</strong>.</li>
+</ol>
+
+<h2 id="opties">12. Opties</h2>
+<p>Bij <strong>Beeld, Taal</strong> kies je Nederlands of English. Mailmate vraagt dan of het opnieuw moet starten; de nieuwe taal geldt na het starten. Alle vensters, menu's en meldingen van Mailmate zijn vertaald; de knoppen Ja, Nee en OK in meldingen komen van Windows en volgen de taal van Windows. Met English gekozen opent Help, Handleiding een Engelse handleiding.</p>
+<p>Bij <strong>Extra, Opties</strong> stel je onder andere in:</p>
+<ul>
+  <li>of het voorbeeldvenster onder de lijst staat;</li>
+  <li>of berichten in een nieuw venster openen of in een tabblad;</li>
+  <li>of en hoe vaak Mailmate automatisch mail ophaalt;</li>
+  <li><strong>Concepten opslaan om de zoveel minuten</strong>, standaard 2. Met 0 staat het uit.</li>
+  <li>de knop <strong>Recente adressen wissen</strong>, die de lijst met voorgestelde adressen leegmaakt;</li>
+  <li><strong>Bij het starten zoeken naar updates</strong>, standaard aan. Staat het uit, dan zoek je zelf met Help, Controleren op updates.</li>
+  <li><strong>Leesbevestiging vragen</strong>, standaard uit. Staat het aan, dan vraagt Mailmate bij elk bericht dat je verzendt de ontvanger om een bevestiging dat het gelezen is. De ontvanger kan dat weigeren, en niet elk mailprogramma doet het.</li>
+  <li><strong>Reageren op leesbevestiging</strong>: wat Mailmate doet als je een bericht opent waarvan de afzender om een leesbevestiging vraagt. <strong>Altijd vragen</strong> (standaard): Mailmate vraagt of je een leesbevestiging wilt versturen. <strong>Altijd versturen</strong>: Mailmate verstuurt hem meteen, zonder melding. <strong>Nooit versturen</strong>: Mailmate doet niets. Mailmate vraagt dit één keer per bericht. Een verstuurde leesbevestiging staat daarna in Verzonden items.</li>
+  <li><strong>Kleuren</strong>: <strong>Zoals Windows</strong> (standaard), <strong>Licht</strong> of <strong>Donker</strong>. Staat Windows op de donkere modus, dan is Mailmate met Zoals Windows ook donker. Donker is rustiger voor de ogen, ook voor wie naast je zit. Lichte HTML-berichten worden dan ook donker getoond. De nieuwe kleuren zie je nadat je Mailmate opnieuw hebt gestart.</li>
+</ul>
+<p>Met <kbd>Ctrl+Tab</kbd> ga je naar een ander tabblad. Op het tabblad <strong>Toegankelijkheid</strong> staat alles wat het werken met JAWS of NVDA kan verbeteren:</p>
+<ul>
+  <li><strong>HTML-weergave</strong>: hoe HTML-berichten worden getoond, met WebView2 (standaard) of met de weergave van Windows (Internet Explorer-techniek). Die laatste is ouder en minder veilig.</li>
+  <li><strong>WebView-focusvertraging in seconden</strong>, standaard 0,6. Leest de screenreader een bericht twee keer, maak deze tijd dan langer.</li>
+  <li><strong>Toegankelijkheid van WebView2 altijd aan</strong>, standaard aan. Een wijziging werkt nadat je Mailmate opnieuw hebt gestart.</li>
+  <li><strong>HTML-berichten laten voorlezen door JAWS</strong>, standaard aan, en de <strong>wachttijd voor het voorlezen</strong>, standaard 1 seconde. Begint het voorlezen te vroeg of niet bovenaan, maak de wachttijd dan langer.</li>
+  <li><strong>Windows-tekstvak bij schrijven</strong>, standaard aan. De berichttekst is dan het standaard tekstvak van Windows, zoals in het oude Kladblok. Dan herhaalt de screenreader bij een lege regel in een nieuw bericht niet de vorige regel. Hoor je toch regels dubbel, zet het vakje dan uit en probeer het in een nieuw berichtvenster.</li>
+  <li><strong>Status in berichtenlijst</strong>: <strong>Hele woorden</strong> (standaard) of <strong>Korte woorden</strong>. Met korte woorden staat er Og voor ongelezen, Ba voor beantwoord en Dg voor doorgestuurd. Dat is handig op een brailleleesregel.</li>
+  <li><strong>Extra melding bij selecteren met Shift+pijl</strong>: standaard uit. Zet dit alleen aan als je niets hoort bij het selecteren van berichten met <kbd>Shift</kbd> en een pijltjestoets. Hoor je de berichten dubbel, zet het dan weer uit.</li>
+  <li><strong>Geluid aan?</strong> en <strong>Gesproken melding bij nieuwe mail</strong>, allebei standaard aan.</li>
+</ul>
+<p>Op het tabblad <strong>Geavanceerd</strong> zet je het logboek aan of uit. Dat is alleen nodig om een probleem uit te zoeken.</p>
+<p>Daar staat ook de knop <strong>Locatie gegevens</strong>. Die opent een venster met de map met je berichten, accounts en instellingen. Met <strong>Wijzig</strong> kies je een andere map, bijvoorbeeld om van profiel te wisselen. Staan er in die map al gegevens van Mailmate, dan gebruikt Mailmate die. Anders vraagt Mailmate of je alles wilt meenemen, of met een leeg profiel wilt beginnen. Kies je daarna <strong>OK</strong>, ook in Opties, dan start Mailmate opnieuw. De gegevens op de oude plek blijven staan. Met <strong>Standaardlocatie</strong> ga je terug naar de gewone map; nieuwere mail uit de andere map gaat dan niet mee.</p>
+<p>Je kunt Mailmate ook meteen met een bepaald profiel starten, bijvoorbeeld met een eigen snelkoppeling: <code>Mailmate.exe /profile:"d:\mailmate profiel"</code>. Dat geldt alleen voor die keer; start je Mailmate gewoon, dan opent je gewone profiel. Staan er in die map nog geen gegevens, dan vraagt Mailmate of het daar een nieuw, leeg profiel moet maken. Er kan maar één Mailmate tegelijk open zijn: sluit eerst het andere profiel.</p>
+<p>Op het tabblad <strong>Algemeen</strong> kies je bij <strong>Berichten schrijven in</strong> tussen <strong>HTML (met opmaak)</strong> (standaard) en <strong>Platte tekst</strong>. Met HTML is de berichttekst een HTML-venster, zoals bij de handtekening. Je staat er meteen in de formuliermodus en kunt direct typen. Tekst die je uit OpenOffice of Word plakt, houdt koppen, vet en lijsten. Met <kbd>Ctrl+1</kbd>, <kbd>Ctrl+2</kbd> en <kbd>Ctrl+3</kbd> maak je van een regel een kop, met <kbd>Ctrl+0</kbd> weer gewone tekst. Fout gespelde woorden zijn gemarkeerd, zodat JAWS en NVDA ze zelf melden, ook als je er met de pijltjes overheen gaat. <kbd>F7</kbd> werkt hier ook.</p>
+<p>De derde keuze is <strong>Windows-tekstvak met opmaak</strong>. Je schrijft dan ook met opmaak, maar in een gewoon tekstvak. De screenreader gaat dus niet naar de formuliermodus. Mailmate zegt zelf <q>kop 1</q>, <q>opsomming</q> of <q>verkeerd gespeld</q> als je met de pijltjes door de tekst gaat. In het schrijfvenster is er dan een menu <strong>Opmaak</strong> (<kbd>Alt+M</kbd>):</p>
+<ul>
+  <li><kbd>Ctrl+B</kbd>, <kbd>Ctrl+I</kbd> en <kbd>Ctrl+U</kbd>: vet, cursief en onderstrepen.</li>
+  <li><kbd>Ctrl+D</kbd>: lettertype, grootte en kleur.</li>
+  <li><kbd>Ctrl+1</kbd>, <kbd>Ctrl+2</kbd> en <kbd>Ctrl+3</kbd>: kop; <kbd>Ctrl+0</kbd>: gewone tekst.</li>
+  <li><kbd>Ctrl+Shift+L</kbd>: opsomming. Een genummerde lijst kies je in het menu. Met <kbd>Enter</kbd> op een lege regel stopt de lijst.</li>
+  <li><kbd>Ctrl+L</kbd>, <kbd>Ctrl+E</kbd> en <kbd>Ctrl+R</kbd>: links uitlijnen, centreren en rechts uitlijnen.</li>
+  <li><kbd>Ctrl+K</kbd>: een link maken.</li>
+</ul>
+<p>Plak je tekst uit Word, OpenOffice of een webpagina, dan blijven koppen, lijsten, vet, cursief en links staan. Lettertype, kleur, tabellen en afbeeldingen gaan niet mee. Een concept met een tabel of afbeelding opent daarom in het HTML-venster.</p>
+
+<h2 id="sneltoetsen">13. Overzicht van sneltoetsen</h2>
+
+<table>
+  <caption>Sneltoetsen in het hoofdvenster</caption>
+  <thead><tr><th scope="col">Toets</th><th scope="col">Wat het doet</th></tr></thead>
+  <tbody>
+    <tr><td><kbd>F5</kbd> of <kbd>Ctrl+M</kbd></td><td>Verzenden en ontvangen</td></tr>
+  <tr><td><kbd>Shift+F5</kbd></td><td>Verzend berichten</td></tr>
+  <tr><td><kbd>Ctrl+Shift+F5</kbd></td><td>Stop verzenden en ontvangen</td></tr>
+    <tr><td><kbd>Ctrl+N</kbd></td><td>Nieuw bericht</td></tr>
+    <tr><td><kbd>Ctrl+R</kbd></td><td>Beantwoorden</td></tr>
+    <tr><td><kbd>Ctrl+Shift+R</kbd></td><td>Allen beantwoorden</td></tr>
+    <tr><td><kbd>Ctrl+F</kbd></td><td>Doorsturen</td></tr>
+    <tr><td><kbd>Enter</kbd></td><td>Bericht openen</td></tr>
+    <tr><td><kbd>Esc</kbd></td><td>Bericht sluiten, of zoeken stoppen</td></tr>
+    <tr><td><kbd>Alt+Enter</kbd></td><td>Eigenschappen van het bericht</td></tr>
+    <tr><td><kbd>Alt+Shift+Enter</kbd></td><td>Alle kopregels</td></tr>
+    <tr><td><kbd>Pijl links</kbd> en <kbd>Pijl rechts</kbd></td><td>Kolom voor kolom door een bericht in de lijst</td></tr>
+    <tr><td><kbd>Ctrl+Pijl links</kbd> en <kbd>Ctrl+Pijl rechts</kbd></td><td>Berichten met hetzelfde onderwerp onder elkaar in- en uitklappen (of een conversatie dicht- en openvouwen)</td></tr>
+    <tr><td><kbd>Ctrl+C</kbd></td><td>Kolom kopiëren (na pijl links of rechts), anders het bericht kopiëren</td></tr>
+    <tr><td><kbd>Spatie</kbd></td><td>Volgend ongelezen bericht</td></tr>
+    <tr><td><kbd>Spatie</kbd> in de mappenlijst</td><td>Naar de eerste map met ongelezen mail vanaf de map waar je staat, op het eerste ongelezen bericht</td></tr>
+    <tr><td><kbd>Ctrl+Q</kbd></td><td>Markeren als gelezen</td></tr>
+    <tr><td><kbd>Ctrl+U</kbd></td><td>Markeren als ongelezen</td></tr>
+    <tr><td><kbd>Ctrl+Shift+G</kbd></td><td>Vlag aan of uit</td></tr>
+    <tr><td><kbd>Delete</kbd> of <kbd>Ctrl+D</kbd></td><td>Verwijderen</td></tr>
+    <tr><td><kbd>Shift+Delete</kbd></td><td>Permanent verwijderen (in de berichtenlijst en in een geopend bericht)</td></tr>
+    <tr><td><kbd>Ctrl+Shift+V</kbd></td><td>Verplaatsen naar map</td></tr>
+    <tr><td><kbd>F3</kbd> of <kbd>Ctrl+Shift+F</kbd></td><td>Uitgebreid zoeken</td></tr>
+    <tr><td><kbd>Ctrl+I</kbd> of <kbd>Ctrl+Shift+I</kbd></td><td>Terug naar Postvak IN, waar je ook bent, op het bericht waar je daar het laatst stond</td></tr>
+    <tr><td><kbd>Ctrl+Y</kbd></td><td>Ga naar map: een lijst met mappen om er een te kiezen</td></tr>
+    <tr><td><kbd>Ctrl+Shift+E</kbd></td><td>Nieuwe map</td></tr>
+    <tr><td><kbd>Ctrl+Shift+B</kbd></td><td>Adresboek</td></tr>
+    <tr><td><kbd>Ctrl+Shift+A</kbd></td><td>In een bericht dat je leest: naar de lijst met bijlagen</td></tr>
+    <tr><td><kbd>F6</kbd> en <kbd>Shift+F6</kbd></td><td>Volgend en vorig deel van het venster</td></tr>
+    <tr><td><kbd>Ctrl+Tab</kbd></td><td>Wisselen tussen lijst en geopende berichten</td></tr>
+    <tr><td><kbd>Alt+Pijl rechts</kbd> en <kbd>Alt+Pijl links</kbd></td><td>In een bericht dat je leest: het volgende en vorige bericht uit de lijst openen</td></tr>
+    <tr><td>Toepassingstoets of <kbd>Shift+F10</kbd></td><td>Snelmenu</td></tr>
+    <tr><td><kbd>F1</kbd></td><td>Deze handleiding</td></tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>Sneltoetsen bij het schrijven van een bericht</caption>
+  <thead><tr><th scope="col">Toets</th><th scope="col">Wat het doet</th></tr></thead>
+  <tbody>
+    <tr><td><kbd>Alt+S</kbd> of <kbd>Ctrl+Enter</kbd></td><td>Verzenden</td></tr>
+    <tr><td><kbd>Ctrl+S</kbd></td><td>Opslaan als concept</td></tr>
+    <tr><td><kbd>Ctrl+Shift+A</kbd></td><td>In een nieuw bericht: een bijlage toevoegen</td></tr>
+    <tr><td><kbd>Ctrl+F</kbd></td><td>Zoeken in de berichttekst</td></tr>
+    <tr><td><kbd>F3</kbd> / <kbd>Shift+F3</kbd></td><td>Volgende of vorige zoeken</td></tr>
+    <tr><td><kbd>Ctrl+H</kbd></td><td>Vervangen in de berichttekst</td></tr>
+    <tr><td><kbd>Esc</kbd></td><td>Sluiten</td></tr>
+  </tbody>
+</table>
+
+<p><a href="#inhoud">Terug naar de inhoud</a></p>
+</main>
+</body>
+</html>

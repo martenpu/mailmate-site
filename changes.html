@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wat is er nieuw in Mailmate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="index.html">Start</a></li>
+<li><a href="download.html">Downloaden</a></li>
+<li><a href="manual-nl.html">Handleiding</a></li>
+<li><a href="changes.html" aria-current="page">Wat is er nieuw</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+<li><a href="en.html" lang="en" hreflang="en">English</a></li>
+</ul>
+</nav>
+<main>
+<h1>Wat is er nieuw in Mailmate</h1>
+<h2>Versie 1.70.11 (29 december 2026)</h2>
+<ul>
+<li>Bestanden die Mailmate maakt hebben nu een Engelse naam: Mailmate-update.log (was Mailmate-bijwerken.log), Mailmate-startup-error.txt (was Mailmate-startfout.txt) en Not imported.txt (was Niet geimporteerd.txt). Het oude bijwerklogboek gaat weg als Logboek bijhouden uit staat, of als je Logboek leegmaken kiest.</li>
+<li>Bijwerken werkt nu ook als Mailmate in een beveiligde map staat, zoals C:\Program Files. Mailmate legt dan uit dat er toestemming nodig is en daarna vraagt Windows erom. Kies je Niet bijwerken, dan start de huidige versie en komt de vraag bij de volgende start terug.</li>
+<li>Nieuw: een installatieprogramma, mailmatesetup.exe, in het Nederlands en Engels. Je kunt daarin kiezen om Mailmate als mailprogramma in Windows in te stellen, een snelkoppeling op het bureaublad te maken en Mailmate in het menu Kopiëren naar te zetten. Beheerdersrechten zijn normaal niet nodig. Kies je een beveiligde map, zoals C:\Program Files, dan kun je de voorgestelde map laten invullen of toch daar installeren; Windows vraagt dan om toestemming. Verwijderen kan via de instellingen van Windows, bij Apps; je berichten, accounts en instellingen blijven dan staan.</li>
+<li>Antwoord naar adres in het snelmenu van een bericht toont geen adressen meer om misbruik te melden, zoals X-Report-Abuse-To en X-Complaints-To. De naam van het veld staat nu vooraan, bijvoorbeeld Aan: of CC:.</li>
+<li>Bericht lezen: Van, Aan, CC en BCC zijn nu losse velden, te bereiken met Shift+Tab en Tab. CC en BCC staan er alleen als ze zijn ingevuld. Met F6 kom je in de lijst Berichtgegevens, met één adres per regel en daaronder datum, onderwerp en bijlagen. Enter op een adres opent een menu: Bericht maken aan dit adres, Adres kopiëren of Zet in adresboek.</li>
+<li>Bericht openen in een nieuw venster met de Tekstweergave aan: de focus staat nu meteen in de berichttekst. Eerst stond die in de berichtgegevens.</li>
+<li>Nieuw bericht: kies je bij Van een ander adres, dan meldt Mailmate eerst dat adres en wisselt daarna pas de handtekening. Zo komt de melding niet meer achter die van de berichttekst aan.</li>
+<li>Nieuw bericht: menu Bewerken (Alt+W) met Zoeken (Ctrl+F), Volgende zoeken (F3), Vorige zoeken (Shift+F3) en Vervangen (Ctrl+H). Vervangen kan een voor een of alles in een keer; je hoort dan hoe vaak er iets vervangen is. In het geciteerde bericht en de handtekening vervangt Mailmate niets, zoeken kan daar wel.</li>
+<li>Extra, Opties, Toegankelijkheid: nieuwe keuze Extra melding bij selecteren met Shift+pijl, standaard uit. Zet deze alleen aan als je niets hoort bij het selecteren van berichten met Shift+pijl. Hoor je de berichten dubbel, zet hem dan weer uit.</li>
+<li>Berichtenlijst: selecteer je met Shift+pijl omhoog of omlaag en kun je niet verder, dan hoor je nu hetzelfde piepje als bij een gewone pijl. Staat er maar één regel in de lijst, bijvoorbeeld een ingeklapte reeks, dan wordt die regel ook voorgelezen. Eerst bleef het stil.</li>
+<li>Toegankelijkheidslogboek: schrijft nu ook op wat er bij pijl omhoog en omlaag gebeurt, met en zonder Shift: waar de focus is en hoeveel berichten geselecteerd zijn. Handig als selecteren bij iemand niet werkt.</li>
+<li>Adresboek: staat iemand er twee keer in, kies dan in het snelmenu (toepassingstoets) of het menu Adresboek Toevoegen aan bestaande contactpersoon. Kies daarna bij wie het hoort. Alle adressen komen bij die contactpersoon en de dubbele verdwijnt. Mailmate zet je meteen op de naam die er het meest op lijkt.</li>
+<li>Opgelost: drukte je in de tekst van een HTML-bericht dat je schrijft op Alt, dan werkten de pijltjes niet in het menu. Ook sloot Escape op de menubalk meteen het hele bericht, zowel bij schrijven als bij een bericht in een eigen venster. Escape verlaat nu alleen het menu.</li>
+<li>Nieuw: Bestand, Importeren, Hele map met berichten. Zet alle .eml- en .msg-bestanden uit een map in Mailmate, ook als het er honderdduizenden zijn. Submappen worden mappen in Mailmate. Mappen met meer dan 10.000 berichten verdeelt Mailmate per jaar, en boven 100.000 per maand; je kunt ook een andere indeling kiezen. Je hoort de voortgang en kunt stoppen; importeer je dezelfde map later nog eens, dan gaat Mailmate verder waar het gebleven was. De bestanden zelf blijven staan.</li>
+<li>Geschikt voor heel grote archieven: de berichttekst om in te zoeken staat niet meer in het geheugen, maar in het bestand bodytext.dat. Bij de eerste start zet Mailmate dit vanzelf om; het oude bestand blijft bewaard als bodytext-oud.json. Mailmate gebruikt daardoor ook minder geheugen.</li>
+<li>IMAP: mappen die je aanzet bij Extra, Accounts, Eigenschappen, tabblad Mappen (en de map Spam) blijven nu net als Postvak IN gelijk met de server: nieuw, gelezen, vlag en verwijderd, in beide richtingen. Verplaats je op de server een bericht naar een andere map die aan staat, dan verhuist het in Mailmate mee. De prullenbak op de server haalt Mailmate alleen op. Verwijder je zo'n map in Mailmate, dan vraagt Mailmate of hij ook op de server weg moet. Bij Ja gaan de berichten daar eerst naar de prullenbak; bij Nee blijft de map op de server staan en haalt Mailmate hem niet meer op.</li>
+<li>Hernoem je in Mailmate een map die van de IMAP-server komt, dan komt nieuwe mail nu in de map met de nieuwe naam. Eerst kwam de oude map weer terug.</li>
+<li>Opgelost, IMAP: een bericht dat je in een ander programma verwijdert (zoals Thunderbird), kon in Mailmate blijven staan. Dat gebeurde als dat programma het bericht op de server alleen als verwijderd markeert. Mailmate zet het nu ook dan in Verwijderde items.</li>
+<li>Opgelost, IMAP: lukte verwijderen op de server een keer niet, bijvoorbeeld door een verbroken verbinding, dan bleef het bericht daar voorgoed staan. Mailmate probeert het nu bij elk volgend ophalen opnieuw. Weigert de server het, dan meldt Mailmate dat.</li>
+<li>Zoeken (F3): Mailmate zoekt nu ook in de onderliggende mappen van de map waar je staat. Achter een bericht uit een onderliggende map hoor je de naam van die map. Sta je op Lokale mappen, dan zoekt F3 in alle mappen. Zoeken in is nu een keuzelijst, met een nieuwe keuze Alle mappen, en bij een map met onderliggende mappen ook Alleen deze map.</li>
+<li>Berichten van mailinglijsten van groups.io: de onzichtbare tekens _._,_._,_ worden niet meer getoond, zodat de screenreader ze niet meer voorleest.</li>
+<li>Extra, Opties, Toegankelijkheid, Status in berichtenlijst: de korte woorden zijn nu Og (ongelezen), Ba (beantwoord) en Dg (doorgestuurd).</li>
+<li>Opgelost: plakte je bij het schrijven van een bericht een bijlage met Ctrl+V, dan raakte JAWS het tekstveld kwijt en werkten de pijltjes en typen pas weer na Shift+Tab en Tab. De lijst Bijlagen meldt zich nu pas als je er zelf naartoe gaat.</li>
+<li>Ga naar map (Ctrl+Y): submappen van een samengevouwen map staan niet meer in de lijst. Vouw je de map uit, dan zijn ze er weer.</li>
+<li>Mappenlijst, snelmenu (toepassingstoets of rechtsklik): Samenvouwen of Uitvouwen, bij een map met submappen. Mailmate onthoudt welke mappen je hebt samengevouwen, ook als je dat met pijl links doet en ook na opnieuw starten. Na het sluiten van het snelmenu blijft de screenreader op de gekozen map staan.</li>
+<li>Extra, Geblokkeerde gebruikers: met Wijzigen (F2 of Enter) pas je een blokkering aan.</li>
+<li>Afzender blokkeren: bij Afzender is exact kun je de afzender niet meer aanpassen, alleen lezen. Bij Afzender bevat kan dat nog wel.</li>
+<li>Opgelost: bij schrijven in HTML werden foute woorden gemarkeerd in de taal van Windows, ook als je bij Extra, Opties, Spelling een andere taal had gekozen. De markering en de voorstellen in het snelmenu gebruiken nu dezelfde taal als F7. In het snelmenu staan ook Alles negeren en Toevoegen aan woordenlijst.</li>
+<li>Spellingscontrole: staat Taal voor de spelling op Automatisch, dan herkent Mailmate de taal van je bericht zelf, uit de talen in de talenlijst van Windows. Dat geldt voor F7, voor de markeringen en voor de voorstellen.</li>
+<li>Extra, Opties, Spelling: bij Taal voor de spelling staan alleen nog de talen uit de talenlijst van Windows, zonder andere varianten zoals Engels (Ierland).</li>
+<li>Nieuw: Mailmate starten met een bepaald profiel, bijvoorbeeld in een eigen snelkoppeling: Mailmate.exe /profile:"d:\mailmate profiel". Dit geldt alleen voor die keer. Staan er in die map nog geen gegevens, dan vraagt Mailmate of het daar een nieuw, leeg profiel moet maken.</li>
+<li>Nieuw: Extra, Opties, Geavanceerd, knop Locatie gegevens. In dat venster lees je in welke map je berichten, accounts en instellingen staan. Met Wijzig kies je een andere map. Staan daar al gegevens van Mailmate, dan gebruikt Mailmate die; zo kun je wisselen van profiel. Anders kies je of alles meegaat of dat je met een leeg profiel begint. De gegevens op de oude plek blijven staan.</li>
+<li>Nieuw: Mailmate in het menu Kopiëren naar van de Verkenner. Zet het erin met de knop Mailmate in menu Kopiëren naar, bij Extra, Opties, Algemeen. Kies je daarna bij een of meer bestanden Kopiëren naar, Mailmate, dan opent er een nieuw bericht met die bestanden als bijlage. Was Mailmate nog dicht, dan komt alleen het nieuwe bericht.</li>
+<li>Nieuw: Mailmate als standaard mailprogramma van Windows. De knop Mailmate als standaard mailprogramma instellen staat bij Extra, Opties, Algemeen. Die opent de instellingen van Windows; daar kies je Mailmate bij MAILTO. Klik je daarna in een ander programma op een mailadres, dan opent er een nieuw bericht in Mailmate. Was Mailmate nog dicht, dan komt alleen het nieuwe bericht, zonder de rest van Mailmate; na verzenden of sluiten stopt Mailmate weer. Lukt verzenden niet, dan opent Mailmate wel helemaal.</li>
+<li>Nieuw: Extra, Opties, Algemeen, Berichten schrijven in heeft een derde keuze: Windows-tekstvak met opmaak. Je schrijft dan met koppen, vet, cursief, lijsten en links in een gewoon tekstvak. JAWS gaat er niet naar de formuliermodus, dus je hoort ook geen piepje. Mailmate zegt zelf kop 1, opsomming en verkeerd gespeld als je met de pijltjes door de tekst gaat. In het schrijfvenster staat dan het menu Opmaak.</li>
+<li>Opgelost: stond de spellingscontrole uit (Extra, Opties, Spelling), dan meldde de screenreader bij schrijven in HTML toch nog fout gespelde woorden. Dat gebeurt nu ook niet meer als alleen Fout woord melden tijdens het typen uit staat.</li>
+<li>Opgelost: bij het eerste bericht dat je na het starten opende, las de screenreader eerst nog iets van de venstertitel. Het eerste bericht opent nu net zo als alle volgende. Staat het voorbeeldvenster uit, dan is dit met JAWS nog niet veranderd.</li>
+<li>Opgelost: JAWS las bij het eerste bericht na het starten soms het begin dubbel, als de wachttijd voor het voorlezen korter was dan 1 seconde. Bij het eerste bericht wacht Mailmate nu minstens 1 seconde; daarna geldt de ingestelde wachttijd.</li>
+<li>Nieuw: staat er een gewoon bericht in de map Spam, kies dan Geen spam in het snelmenu (toepassingstoets) of in het menu Bewerken. Het bericht gaat naar Postvak IN, en een markering zoals [SPAM] vooraan in het onderwerp verdwijnt. Bij een IMAP-account zet Mailmate het bij het volgende ophalen ook bij je provider terug in Postvak IN, zodat het spamfilter daar ervan kan leren. Bij POP3 kan dat niet.</li>
+<li>Nieuw: eigen mappen per account. Kies bij Extra, Accounts, Eigenschappen in de keuzelijst Mappen voor mail de optie Eigen mappen voor dit account. Standaard staat daar Alle mail komt in Postvak IN. In de mappenlijst komt dan een map met de naam van het account, bijvoorbeeld Gmail, met daaronder een eigen Postvak IN, Verzonden items en Spam, en de mappen van de server. Wijzig je later de accountnaam, dan krijgt de map ook die naam, behalve als je de map zelf hernoemd hebt. Nieuwe mail van dat account komt niet meer in het gewone Postvak IN. De berichten die er al zijn, verhuizen mee; kies je weer Alle mail komt in Postvak IN, dan gaan ze terug. Verwijderde items, Concepten, Postvak UIT en Geblokkeerd blijven gemeenschappelijk.</li>
+<li>Opgelost: Ctrl+I (naar Postvak IN) kwam vaak op een oud bericht uit, omdat alleen berichten telden die je met Enter opende. Nu kom je op het bericht waar je daar het laatst stond. Ook las de screenreader soms eerst een ander bericht voor.</li>
+<li>Opgelost: was je in een nieuw bericht met Tab op de knoppenbalk Opmaak geweest, dan kwam je daarna met Tab en Shift+Tab niet meer bij Van, Aan, CC en BCC.</li>
+<li>Veiliger bijlagen: een bijlage die je opent, opslaat of kopieert, krijgt het kenmerk van Windows dat hij van internet komt. Word en Excel openen hem dan in Beveiligde weergave. Mailmate waarschuwt nu ook bij onder meer schijfbestanden (.iso) en Office-bestanden met macro's. Tijdelijke bestanden van geopende bijlagen worden na een dag opgeruimd, behalve als je ze bewerkt hebt.</li>
+<li>Opties, Toegankelijkheid, HTML-weergave: bij de Internet Explorer-techniek staat nu "minder veilig". De andere keuze heet nu gewoon WebView2.</li>
+<li>Mailmate ruimt meer tijdelijke bestanden op, zoals oude uitgepakte versies van het programma en oude crashverslagen van WebView2. Dat gebeurt op de achtergrond, 20 seconden na het starten. Ook na een crash wacht het starten niet meer op het opruimen.</li>
+<li>Opgelost: aanmelden bij Google of Microsoft in de browser kon blijven hangen, met de melding dat het te lang duurde. Je hebt nu 10 minuten in plaats van 5, en je kunt Aanmelden in browser zo nodig meteen opnieuw kiezen. Sluit je het venster van het account terwijl het aanmelden nog loopt, dan komt er geen foutmelding meer.</li>
+<li>Opgelost: start je een oudere Mailmate op dezelfde gegevens, dan raakte een account zijn eigen mappen kwijt. De mappen bleven staan, maar nieuwe mail kwam weer in het gewone Postvak IN. Mailmate herstelt dat nu zelf bij het starten. Instellingen van een nieuwere versie blijven voortaan bewaard.</li>
+<li>Nieuw: Mailmate waarschuwt voor misleidende links. Staat er in de tekst van een link een webadres, maar gaat de link naar een andere website, dan vraagt Mailmate eerst of je hem wilt openen. Je hoort welk adres in de tekst staat en waar de link echt heen gaat. Nee is de standaardkeuze.</li>
+<li>Opgelost: zoeken met aanhalingstekens, zoals "test naar gmail", vond niets. Bij Woorden ergens (F3) moeten woorden tussen aanhalingstekens nu precies zo na elkaar staan. Zonder aanhalingstekens mag elk woord op een andere plek staan, zoals het al was.</li>
+<li>Keuzelijsten melden een andere keuze nu ook als nieuwe waarde aan de screenreader, zodat de leesregel beter meeloopt.</li>
+<li>Geen spam staat nu ook in het snelmenu bij berichten buiten de map Spam, als het onderwerp met een spammarkering begint, zoals [SPAM], ***SPAM*** of [Junk]. Dan verdwijnt alleen de markering en blijft het bericht staan. Handig bij POP3, want daar komt zulke mail gewoon in Postvak IN.</li>
+<li>Nieuw in het menu Extra: Verzend berichten (Shift+F5) verstuurt alleen wat in Postvak UIT staat, zonder mail op te halen. Stop verzenden en ontvangen (Ctrl+Shift+F5) breekt af waar Mailmate mee bezig is. Niet verzonden berichten blijven in Postvak UIT.</li>
+<li>Opgelost: met een heel grote bijlage (bijvoorbeeld 4 GB) werd Mailmate erg traag. Bijlagen mogen samen nu hoogstens 150 MB zijn. Boven 25 MB vraagt Mailmate eerst of je de bijlage toch wilt toevoegen, omdat veel mailservers zulke berichten weigeren. Is een bericht groter dan je mailserver toestaat, dan zegt Mailmate dat meteen.</li>
+<li>Berichtenlijst: de kolom Status zegt nu ook beantwoord en doorgestuurd, voor berichten die je vanaf nu beantwoordt of doorstuurt. Bij IMAP neemt Mailmate dit ook over van de server, bijvoorbeeld van je telefoon, als de server dat bijhoudt.</li>
+<li>Extra, Opties: nieuw tabblad Toegankelijkheid. Daar staan nu HTML-weergave, WebView-focusvertraging, Toegankelijkheid van WebView2, HTML-berichten laten voorlezen door JAWS, de wachttijd daarvoor, Windows-tekstvak bij schrijven, Status in berichtenlijst, Geluid aan en Gesproken melding bij nieuwe mail. Op Geavanceerd staat alleen nog het logboek.</li>
+<li>Extra, Opties, Toegankelijkheid: nieuwe keuze Status in berichtenlijst, met hele woorden of korte woorden (ong, btw, dst). Korte woorden zijn handig op een brailleleesregel.</li>
+<li>Beantwoorden in HTML: het aantal lege regels in het citaat verdubbelde bij elk antwoord. Na een paar mails over en weer had een bericht duizenden lege regels en was JAWS heel lang bezig voordat het las. Dat is hersteld. Mails die al zo binnenkwamen, toont Mailmate zonder die lege regels.</li>
+<li>Adresboek, keuzelijst Sorteren: werkt nu net als de keuzelijst Adresboek. Met de pijltjes kies je alleen; de lijst wordt gesorteerd bij Enter (je gaat dan naar de lijst), Tab of kiezen met de muis.</li>
+<li>Het venster met de leesmij na het bijwerken sluit nu met Escape, ook als je in de tekst staat.</li>
+<li>Snelmenu in een bericht: Koppeling openen en Koppelingsadres kopiëren heten nu Link openen en Linkadres kopiëren.</li>
+<li>Mappenlijst: JAWS zegt nu altijd of een map met submappen open of gesloten is, ook bij in- en uitvouwen met pijl links en rechts. Op de brailleleesregel en bij het voorlezen van de huidige regel staat nu de map waar je op staat; eerst bleef dat de map waar je de lijst binnenkwam.</li>
+<li>Adresboek, Sorteren: nieuwe keuze Groepen bovenaan, als je een of meer groepen hebt. Alle groepen staan dan bij elkaar en je komt op de eerste.</li>
+</ul>
+<h2>Versie 1.70.10 (22 december 2026)</h2>
+<ul>
+<li>Opstartlogboek heet nu "Mailmate startup.log" (was Mailmate-opstarten.log; dat wordt opgeruimd). Het wordt alleen bijgehouden als Logboek bijhouden aan staat (Extra, Opties, Geavanceerd), en Logboek leegmaken haalt het ook weg.</li>
+<li>Spellingscontrole bij het schrijven, met de woordenlijst van Windows:
+<ul>
+<li>F7 (of Opties, Spelling controleren) loopt de fouten langs met voorstellen: Vervangen, Alles vervangen, Negeren, Alles negeren en Toevoegen aan woordenlijst. Het geciteerde bericht en de handtekening worden overgeslagen.</li>
+<li>Tijdens het typen zegt de screenreader "verkeerd gespeld" na een fout woord. Ook met de pijltjes: bij een fout woord (pijl links/rechts, Ctrl+pijl), en bij pijl omhoog/omlaag de foute woorden van de regel.</li>
+<li>Snelmenu in de berichttekst: voorstellen bovenaan als de cursor op een fout woord staat, Spelling controleren, en Ongedaan maken, Knippen, Kopiëren, Plakken, Verwijderen en Alles selecteren.</li>
+<li>Extra, Opties, nieuw tabblad Spelling: aan/uit, melden tijdens het typen, controleren vóór verzenden (standaard uit) en de taal.</li>
+</ul>
+</li>
+<li>Extra, Opties: het tabblad Geavanceerd staat altijd als laatste.</li>
+<li>Nieuw: Extra, Opties, Algemeen, Berichten schrijven in: HTML (met opmaak, standaard) of Platte tekst.
+<ul>
+<li>De berichttekst is dan een HTML-venster zoals bij de handtekening; je komt er meteen in de formuliermodus van JAWS of NVDA.</li>
+<li>Geplakte tekst uit OpenOffice of Word houdt koppen, vet en lijsten. Ctrl+1, 2 en 3 maken een kop, Ctrl+0 weer gewone tekst.</li>
+<li>Fout gespelde woorden zijn gemarkeerd, zodat de screenreader ze zelf meldt. F7 werkt ook.</li>
+<li>Alt+S, Ctrl+Enter, Ctrl+S, Ctrl+Shift+A, F7, Ctrl+Tab en Alt+letter (menu's en velden zoals Alt+A voor Aan) werken ook vanuit de tekst.</li>
+</ul>
+</li>
+<li>Handtekening (Extra, Accounts): de focus gaat meteen in het tekstvak, zonder eerst Enter.</li>
+<li>Plakken uit OpenOffice of Word maakt geen bijlage meer van de tekst (die stond ook als plaatje op het klembord).</li>
+<li>Nieuw: Extra, Opties, Algemeen, Kleuren: Zoals Windows (standaard), Licht of Donker. Donker geldt voor de vensters, lijsten, menu's, het tekstvak en de berichttekst; lichte HTML-berichten worden ook donker getoond. Geldt na opnieuw starten.</li>
+<li>Nieuw: Alt+Pijl rechts en Alt+Pijl links in een bericht dat je leest: het bericht sluiten en het volgende of vorige bericht uit de lijst openen, gelezen of niet.</li>
+<li>Berichtenlijst: staat er maar één bericht in de map, dan leest de screenreader het voor bij pijl omhoog of omlaag.</li>
+<li>Verwijderen of verplaatsen: je komt altijd op het volgende bericht in de lijst, en is dat er niet, op het vorige. Bij veel berichten tegelijk sprong de lijst soms naar een heel andere plek.</li>
+<li>Meer berichten geselecteerd: de selectie blijft staan als de lijst ververst wordt, bijvoorbeeld doordat er nieuwe mail binnenkomt.</li>
+<li>Bijlage toevoegen van pCloud of een netwerkschijf: Mailmate blijft niet meer hangen terwijl het bestand wordt ingelezen. Duurt het langer, dan hoor je dat de bijlage wordt ingelezen.</li>
+<li>Bericht niet verzonden: er komen geen foutvensters meer over elkaar heen, en automatisch ophalen meldt hetzelfde bericht maar een keer.</li>
+<li>Bericht niet verzonden: weigert de server de mail, dan staat bovenaan de melding dat hij in Postvak UIT blijft staan en dat je hem het beste kunt aanpassen of verwijderen.</li>
+<li>Nieuw: groepen in het adresboek (Ctrl+G, of Toevoegen aan groep in het snelmenu). Enter op een groep, of de naam typen in Aan, CC of BCC, stuurt de mail aan alle leden. Standaard gaat dat via BCC, zodat ze elkaars adres niet zien. In het veld staat alleen de naam van de groep; het snelmenu toont de leden.</li>
+<li>Mailmate leek vast te lopen als de melding "Bericht niet verzonden" kwam terwijl het adresboek of een ander venster openstond. De melding komt nu pas als dat venster dicht is.</li>
+<li>Alleen BCC (Aan en CC leeg): de ontvanger ziet bij Aan nu "undisclosed-recipients" in plaats van niets.</li>
+<li>Mailmate-bijwerken.log wordt alleen nog bijgehouden als Logboek bijhouden aan staat; anders ruimt Mailmate het op. Logboek leegmaken haalt het ook weg.</li>
+</ul>
+<h2>Versie 1.70.9 (20 december 2026)</h2>
+<ul>
+<li>Adresboek:
+<ul>
+<li>Meer adresboeken. Mailmate opent het adresboek dat je het laatst koos; het eerste heet "Standaard adresboek".</li>
+<li>Met Shift+Tab kom je in de keuzelijst Adresboek. De contactpersonen verschijnen pas na Enter of Tab, zodat JAWS niet bij elk adresboek de lijst voorleest.</li>
+<li>In de keuzelijst: Applicatietoets of Shift+F10 voor Nieuw adresboek, Naam wijzigen (F2) en Verwijderen (Del).</li>
+<li>Menu Adresboek: Nieuw adresboek, Adresboek hernoemen, Adresboek verwijderen en Importeren. vCard- en CSV-import staan nu hier, niet meer in Bestand, Importeren; ze komen in het gekozen adresboek.</li>
+<li>Verplaatsen naar adresboek: via de Applicatietoets op een contactpersoon of in het menu Adresboek.</li>
+<li>Zet afzender in adresboek: met meer adresboeken vraagt Mailmate in welk adresboek (kiezen met de pijltjes).</li>
+<li>Automatisch toevoegen bij antwoorden: de adressen komen in het adresboek dat je het laatst koos. Beantwoord je je eigen mail, dan kom je zelf ook in het adresboek.</li>
+<li>"Bericht schrijven" heet nu "Bericht maken".</li>
+<li>Opnemen in adresboek vanuit een adres in de mail: zonder naam wordt het deel vóór de @ de naam.</li>
+</ul>
+</li>
+<li>Antwoord naar adres: nieuw submenu in het snelmenu van een bericht, boven Zet afzender in adresboek. Daar kies je een van de adressen uit de kopregels (zonder Return-Path).</li>
+<li>De oude Zet in adresboek heet nu Zet afzender in adresboek; Zet &lt;adres&gt; in adresboek heeft een eigen sneltoetsletter.</li>
+<li>Regels: nieuwe voorwaarde Antwoord aan (het adres bij Reply-To).</li>
+<li>In lijsten met een knop Verwijderen, zoals de regels, werkt nu ook de Del-toets.</li>
+<li>Beantwoorden gaat altijd via het account waarmee de mail binnenkwam.</li>
+<li>Extra, Accounts: de lijst toont per account "actief" of "niet actief". Met de spatie of de knop Actief aan/uit zet je een account aan of uit; een account dat niet actief is, haalt geen mail op en verzendt niet.</li>
+<li>Aanmelden met Google (OAuth) zonder eigen client-ID: Mailmate heeft nu een eigen registratie bij Google. Het wachtwoordveld verdwijnt bij OAuth.</li>
+<li>Velden voor OAuth client-ID en client secret alleen na het aanvinken van "Eigen client-ID en client secret gebruiken" (Google) of "Eigen client-ID gebruiken" (Microsoft).</li>
+<li>Beeld, Sorteren:
+<ul>
+<li>Geldt nu per map, net als de kolommen. Nieuw: Deze sortering toepassen op alle mappen.</li>
+<li>Oplopend en Aflopend heten nu A tot Z en Z tot A; bij sorteren op datum Oudste eerst en Nieuwste eerst.</li>
+</ul>
+</li>
+<li>De venstertitel noemt de map niet meer (alleen "Mailmate"). Daardoor leest JAWS na Ctrl+Spatie of Spatie geen mapnaam meer vóór het bericht. De map staat in de statusregel.</li>
+<li>Alleen BCC verzonden: in Verzonden items staan de BCC-adressen nu in de kolom Aan, en Alt+Enter (Eigenschappen) toont een regel BCC.</li>
+<li>Leesbevestiging (Extra, Opties):
+<ul>
+<li>Leesbevestiging vragen, standaard uit.</li>
+<li>Reageren op leesbevestiging: Altijd vragen (standaard), Altijd versturen of Nooit versturen.</li>
+</ul>
+</li>
+<li>Open in browser: geen onderwerp meer bovenaan, alleen de berichttekst.</li>
+<li>Nieuw bericht: nieuwe knop Verzenden. Tabvolgorde: vanuit Aan met Shift+Tab naar Van (account), Verzenden en Bijlagen; met Tab naar CC, BCC, Onderwerp en de berichttekst.</li>
+<li>POP3: Eerste keer ophalen (laatste maand, 3 maanden, 6 maanden, laatste jaar of alles) werkt nu ook bij POP3, niet alleen bij IMAP. Oudere mail blijft op de server staan en wordt niet verwijderd.</li>
+<li>Tekstweergave: codes die een nieuwsbrief in de tekstversie liet staan, zoals &lt;br /&gt; en CSS-regels als "sup { font-size: 100% !important; }", worden weggelaten. Alleen bij berichten die ook een HTML-versie hebben.</li>
+<li>Na een update toont Mailmate de leesmij van die versie (leesmij&lt;versie&gt;.txt in de updatemap op pCloud, in het Engels readme&lt;versie&gt;.txt) in een alleen-lezen veld met een knop Sluiten. JAWS leest de tekst meteen helemaal voor, en lege regels worden niet dubbel gelezen.</li>
+<li>Een lege map toont weer één regel "Leeg"; zonder die regel bleef JAWS het verwijderde bericht noemen.</li>
+<li>Logbestanden: de tekst staat vóór de datum en tijd, in alle logbestanden. Uit te zetten in Extra, Opties, Geavanceerd: Schrijf tekst vóór de datum in logbestanden (standaard aan).</li>
+<li>Engelse vertaling aangevuld, onder andere vensters, meldingen en de vraag bij Verwijderen in het adresboek.</li>
+<li>Extra, Opties: het vakje voor de focus in de berichttekst tijdens het laden is weggehaald.</li>
+<li>Opstarten: Mailmate schrijft bij elke start de tijd per stap in Mailmate-opstarten.log (in %APPDATA%\Mailmate), om te zien waar het opstarten op een oudere pc tijd kost.</li>
+</ul>
+</main>
+</body>
+</html>
